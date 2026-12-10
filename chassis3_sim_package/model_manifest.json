@@ -1,0 +1,245 @@
+{
+  "files": {
+    "robot_mjcf": "chassis3_robot.xml",
+    "mujoco_reference_scene": "chassis3_mujoco_scene.xml",
+    "mesh_directory": "meshes"
+  },
+  "source_scene_sha256": "1460a8899bb69f44cd71fcf5d91644f9355fe2560f4e1ff7bef934837ed0e5e1",
+  "base": {
+    "floating": true,
+    "robot_mjcf_reference_pos_m": [
+      0,
+      0,
+      0
+    ],
+    "reference_scene_spawn_pos_m": [
+      0.0,
+      0.0,
+      0.2535856213547
+    ],
+    "up_axis": "+Z"
+  },
+  "world_positive_x_wheel_torque_sign": {
+    "left_wheel_motor": -1,
+    "right_wheel_motor": 1
+  },
+  "actuators": [
+    {
+      "mujoco_ctrl_index": 0,
+      "motor_name": "left_front_drive_motor",
+      "target_joint": "left_front_drive",
+      "gear": 1.0,
+      "torque_limits_nm": [
+        -45.0,
+        45.0
+      ]
+    },
+    {
+      "mujoco_ctrl_index": 1,
+      "motor_name": "left_rear_drive_motor",
+      "target_joint": "left_rear_drive",
+      "gear": 1.0,
+      "torque_limits_nm": [
+        -45.0,
+        45.0
+      ]
+    },
+    {
+      "mujoco_ctrl_index": 2,
+      "motor_name": "right_front_drive_motor",
+      "target_joint": "right_front_drive",
+      "gear": 1.0,
+      "torque_limits_nm": [
+        -45.0,
+        45.0
+      ]
+    },
+    {
+      "mujoco_ctrl_index": 3,
+      "motor_name": "right_rear_drive_motor",
+      "target_joint": "right_rear_drive",
+      "gear": 1.0,
+      "torque_limits_nm": [
+        -45.0,
+        45.0
+      ]
+    },
+    {
+      "mujoco_ctrl_index": 4,
+      "motor_name": "left_wheel_motor",
+      "target_joint": "left_wheel_spin",
+      "gear": 1.0,
+      "torque_limits_nm": [
+        -6.0,
+        6.0
+      ]
+    },
+    {
+      "mujoco_ctrl_index": 5,
+      "motor_name": "right_wheel_motor",
+      "target_joint": "right_wheel_spin",
+      "gear": 1.0,
+      "torque_limits_nm": [
+        -6.0,
+        6.0
+      ]
+    }
+  ],
+  "joint_transmissions": [
+    {
+      "name": "left_front_transmission",
+      "joint1": "left_thigh_pivot",
+      "joint2": "left_front_drive",
+      "polycoef": "0 1 0 0 0",
+      "solref": "0.004 1",
+      "solimp": "0.9999 0.9999 0.001 0.5 2"
+    },
+    {
+      "name": "left_rear_transmission",
+      "joint1": "left_first_pivot",
+      "joint2": "left_rear_drive",
+      "polycoef": "0 1 0 0 0",
+      "solref": "0.004 1",
+      "solimp": "0.9999 0.9999 0.001 0.5 2"
+    },
+    {
+      "name": "right_front_transmission",
+      "joint1": "right_thigh_pivot",
+      "joint2": "right_front_drive",
+      "polycoef": "0 1 0 0 0",
+      "solref": "0.004 1",
+      "solimp": "0.9999 0.9999 0.001 0.5 2"
+    },
+    {
+      "name": "right_rear_transmission",
+      "joint1": "right_first_pivot",
+      "joint2": "right_rear_drive",
+      "polycoef": "0 1 0 0 0",
+      "solref": "0.004 1",
+      "solimp": "0.9999 0.9999 0.001 0.5 2"
+    }
+  ],
+  "mechanical_loops": {
+    "left_fourth_shin_closure": [
+      {
+        "name": "left_fourth_shin_closure_minus",
+        "site1": "left_fourth_shin_closure_a_minus",
+        "site2": "left_fourth_shin_closure_b_minus",
+        "solref": "0.0040000000000000001 1",
+        "solimp": "0.9999 0.9999 0.001 0.5 2"
+      },
+      {
+        "name": "left_fourth_shin_closure_plus",
+        "site1": "left_fourth_shin_closure_a_plus",
+        "site2": "left_fourth_shin_closure_b_plus",
+        "solref": "0.0040000000000000001 1",
+        "solimp": "0.9999 0.9999 0.001 0.5 2"
+      }
+    ],
+    "left_spring_lower_closure": [
+      {
+        "name": "left_spring_lower_closure_center",
+        "site1": "left_spring_lower_closure_a_center",
+        "site2": "left_spring_lower_closure_b_center",
+        "solref": "0.0040000000000000001 1",
+        "solimp": "0.9999 0.9999 0.001 0.5 2"
+      }
+    ],
+    "left_thigh_third_closure": [
+      {
+        "name": "left_thigh_third_closure_minus",
+        "site1": "left_thigh_third_closure_a_minus",
+        "site2": "left_thigh_third_closure_b_minus",
+        "solref": "0.0040000000000000001 1",
+        "solimp": "0.9999 0.9999 0.001 0.5 2"
+      },
+      {
+        "name": "left_thigh_third_closure_plus",
+        "site1": "left_thigh_third_closure_a_plus",
+        "site2": "left_thigh_third_closure_b_plus",
+        "solref": "0.0040000000000000001 1",
+        "solimp": "0.9999 0.9999 0.001 0.5 2"
+      }
+    ],
+    "right_fourth_shin_closure": [
+      {
+        "name": "right_fourth_shin_closure_minus",
+        "site1": "right_fourth_shin_closure_a_minus",
+        "site2": "right_fourth_shin_closure_b_minus",
+        "solref": "0.0040000000000000001 1",
+        "solimp": "0.9999 0.9999 0.001 0.5 2"
+      },
+      {
+        "name": "right_fourth_shin_closure_plus",
+        "site1": "right_fourth_shin_closure_a_plus",
+        "site2": "right_fourth_shin_closure_b_plus",
+        "solref": "0.0040000000000000001 1",
+        "solimp": "0.9999 0.9999 0.001 0.5 2"
+      }
+    ],
+    "right_spring_lower_closure": [
+      {
+        "name": "right_spring_lower_closure_center",
+        "site1": "right_spring_lower_closure_a_center",
+        "site2": "right_spring_lower_closure_b_center",
+        "solref": "0.0040000000000000001 1",
+        "solimp": "0.9999 0.9999 0.001 0.5 2"
+      }
+    ],
+    "right_thigh_third_closure": [
+      {
+        "name": "right_thigh_third_closure_minus",
+        "site1": "right_thigh_third_closure_a_minus",
+        "site2": "right_thigh_third_closure_b_minus",
+        "solref": "0.0040000000000000001 1",
+        "solimp": "0.9999 0.9999 0.001 0.5 2"
+      },
+      {
+        "name": "right_thigh_third_closure_plus",
+        "site1": "right_thigh_third_closure_a_plus",
+        "site2": "right_thigh_third_closure_b_plus",
+        "solref": "0.0040000000000000001 1",
+        "solimp": "0.9999 0.9999 0.001 0.5 2"
+      }
+    ]
+  },
+  "tpu_contacts": [
+    {
+      "name": "left_tpu_shin_stop",
+      "geom1": "left_thigh_tpu_stop_collision",
+      "geom2": "left_shin_shin_plate_collision",
+      "condim": "3",
+      "solref": "0.004 1",
+      "solimp": "0.95 0.99 0.001 0.5 2"
+    },
+    {
+      "name": "right_tpu_shin_stop",
+      "geom1": "right_thigh_tpu_stop_collision",
+      "geom2": "right_shin_shin_plate_collision",
+      "condim": "3",
+      "solref": "0.004 1",
+      "solimp": "0.95 0.99 0.001 0.5 2"
+    }
+  ],
+  "mujoco_reference_timestep_s": 0.002,
+  "validation": {
+    "mujoco": {
+      "version": "4.0.1",
+      "robot_bodies": 55,
+      "joints_including_free_root": 55,
+      "qpos_size": 67,
+      "qvel_size": 64,
+      "unique_stl": 213,
+      "scalar_actuators": 6,
+      "explicit_contact_pairs": 2,
+      "mujoco_equalities": 14,
+      "matching_isolated_motion_for_all_six_channels": true,
+      "first_floor_contact_bodies": [
+        "left_wheel",
+        "right_wheel"
+      ],
+      "first_floor_contact_step_end_s": 0.02800000000000001
+    },
+    "isaac_sim_runtime_tested": false
+  }
+}
