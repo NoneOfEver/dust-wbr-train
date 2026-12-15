@@ -1,0 +1,17 @@
+diff --git a/src/chassis/control/chassis_controller.cpp b/src/chassis/control/chassis_controller.cpp
+index 63a8490..9c847fa 100644
+--- a/src/chassis/control/chassis_controller.cpp
++++ b/src/chassis/control/chassis_controller.cpp
+@@ -180,7 +180,11 @@ void ChassisController::ComputeControlOutput(const ChassisCycleInput& input,
+             balance_controller_.Update(input, output);
+             return;
+         case ChassisControlState::kFlight: {
+-            const auto flight = flight_controller_.Update(input, true);
++            // Once a wheel has touchdown support, recover body pitch before
++            // the stable-landing checks hand control back to Balance.
++            FlightLandingControl landing{};
++            landing.pitch_feedback_scale = 0.5;
++            const auto flight = flight_controller_.Update(input, true, landing);
+             output = flight.control;
+             balance_controller_.UpdateMotionEstimation(input, output, false);
+             if (flight.failed) {

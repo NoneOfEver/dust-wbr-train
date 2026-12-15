@@ -1,0 +1,12 @@
+{
+  "envs": 256,
+  "gpu": true,
+  "steps": 4000,
+  "entered_balance": 256,
+  "final_balance": 256,
+  "action_faults": 0,
+  "signed_forward_progress": 256,
+  "min_signed_distance_m": 0.18819592893123627,
+  "median_signed_distance_m": 0.20193099975585938,
+  "env_steps_per_s": 2694.4097168660824
+}

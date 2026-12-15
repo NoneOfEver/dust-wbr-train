@@ -1,0 +1,1 @@
+"""Versioned infantry locomotion training."""

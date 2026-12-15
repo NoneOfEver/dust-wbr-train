@@ -1,0 +1,672 @@
+{
+  ".60": {
+    "isaac_auto": {
+      "passed": 3,
+      "count": 3,
+      "trials": [
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1256,
+              5
+            ],
+            [
+              4039,
+              8
+            ],
+            [
+              4705,
+              5
+            ],
+            [
+              5560,
+              6
+            ],
+            [
+              6047,
+              5
+            ]
+          ],
+          "final_x_m": 5.492536544799805,
+          "approach_checkpoint_sha256": "8c599021ce708cb54df50dcf718ccee3e492a0a6437bdf3fd2f2148fc1189a64",
+          "passed": true
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1256,
+              5
+            ],
+            [
+              4039,
+              8
+            ],
+            [
+              4705,
+              5
+            ],
+            [
+              5560,
+              6
+            ],
+            [
+              6047,
+              5
+            ]
+          ],
+          "final_x_m": 5.492536544799805,
+          "approach_checkpoint_sha256": "8c599021ce708cb54df50dcf718ccee3e492a0a6437bdf3fd2f2148fc1189a64",
+          "passed": true
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1256,
+              5
+            ],
+            [
+              4039,
+              8
+            ],
+            [
+              4705,
+              5
+            ],
+            [
+              5560,
+              6
+            ],
+            [
+              6047,
+              5
+            ]
+          ],
+          "final_x_m": 5.492536544799805,
+          "approach_checkpoint_sha256": "8c599021ce708cb54df50dcf718ccee3e492a0a6437bdf3fd2f2148fc1189a64",
+          "passed": true
+        }
+      ]
+    },
+    "mujoco_auto": {
+      "passed": 0,
+      "count": 3,
+      "trials": [
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4474,
+              0
+            ]
+          ],
+          "final_x_m": 3.063402293882387,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": false
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4474,
+              0
+            ]
+          ],
+          "final_x_m": 3.063402293882387,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": false
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4474,
+              0
+            ]
+          ],
+          "final_x_m": 3.063402293882387,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": false
+        }
+      ]
+    },
+    "mujoco_injected": {
+      "passed": 3,
+      "count": 3,
+      "trials": [
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4047,
+              8
+            ],
+            [
+              4577,
+              5
+            ],
+            [
+              4713,
+              6
+            ],
+            [
+              5157,
+              5
+            ]
+          ],
+          "final_x_m": 6.783031028866956,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": true
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4047,
+              8
+            ],
+            [
+              4577,
+              5
+            ],
+            [
+              4713,
+              6
+            ],
+            [
+              5157,
+              5
+            ]
+          ],
+          "final_x_m": 6.783031028866956,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": true
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4047,
+              8
+            ],
+            [
+              4577,
+              5
+            ],
+            [
+              4713,
+              6
+            ],
+            [
+              5157,
+              5
+            ]
+          ],
+          "final_x_m": 6.783031028866956,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": true
+        }
+      ]
+    }
+  },
+  "1.00": {
+    "isaac_auto": {
+      "passed": 3,
+      "count": 3,
+      "trials": [
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1256,
+              5
+            ],
+            [
+              4033,
+              8
+            ],
+            [
+              4695,
+              5
+            ],
+            [
+              5894,
+              6
+            ],
+            [
+              6070,
+              5
+            ]
+          ],
+          "final_x_m": 5.953493118286133,
+          "approach_checkpoint_sha256": "8c599021ce708cb54df50dcf718ccee3e492a0a6437bdf3fd2f2148fc1189a64",
+          "passed": true
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1256,
+              5
+            ],
+            [
+              4033,
+              8
+            ],
+            [
+              4695,
+              5
+            ],
+            [
+              5894,
+              6
+            ],
+            [
+              6070,
+              5
+            ]
+          ],
+          "final_x_m": 5.953493118286133,
+          "approach_checkpoint_sha256": "8c599021ce708cb54df50dcf718ccee3e492a0a6437bdf3fd2f2148fc1189a64",
+          "passed": true
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1256,
+              5
+            ],
+            [
+              4033,
+              8
+            ],
+            [
+              4695,
+              5
+            ],
+            [
+              5894,
+              6
+            ],
+            [
+              6070,
+              5
+            ]
+          ],
+          "final_x_m": 5.953493118286133,
+          "approach_checkpoint_sha256": "8c599021ce708cb54df50dcf718ccee3e492a0a6437bdf3fd2f2148fc1189a64",
+          "passed": true
+        }
+      ]
+    },
+    "mujoco_auto": {
+      "passed": 0,
+      "count": 3,
+      "trials": [
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4653,
+              0
+            ]
+          ],
+          "final_x_m": 3.934871310744868,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": false
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4653,
+              0
+            ]
+          ],
+          "final_x_m": 3.934871310744868,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": false
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4653,
+              0
+            ]
+          ],
+          "final_x_m": 3.934871310744868,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": false
+        }
+      ]
+    },
+    "mujoco_injected": {
+      "passed": 3,
+      "count": 3,
+      "trials": [
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4047,
+              8
+            ],
+            [
+              4481,
+              5
+            ],
+            [
+              5597,
+              6
+            ],
+            [
+              6141,
+              5
+            ]
+          ],
+          "final_x_m": 6.469503455924755,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": true
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4047,
+              8
+            ],
+            [
+              4481,
+              5
+            ],
+            [
+              5597,
+              6
+            ],
+            [
+              6141,
+              5
+            ]
+          ],
+          "final_x_m": 6.469503455924755,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": true
+        },
+        {
+          "transitions_ms": [
+            [
+              1,
+              0
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              331,
+              4
+            ],
+            [
+              1288,
+              5
+            ],
+            [
+              4047,
+              8
+            ],
+            [
+              4481,
+              5
+            ],
+            [
+              5597,
+              6
+            ],
+            [
+              6141,
+              5
+            ]
+          ],
+          "final_x_m": 6.469503455924755,
+          "approach_checkpoint_sha256": "7c7b2cf400729eb161aa3b973f40436dab779b876f0547fb0f8a9ecd12e6b09a",
+          "passed": true
+        }
+      ]
+    }
+  }
+}

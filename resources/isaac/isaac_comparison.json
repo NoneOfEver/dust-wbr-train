@@ -1,0 +1,711 @@
+{
+  "asset": "chassis3_candidate.usd",
+  "dt_s": 0.002,
+  "steps": 250,
+  "actuators": [
+    "left_front_drive_motor",
+    "left_rear_drive_motor",
+    "right_front_drive_motor",
+    "right_rear_drive_motor",
+    "left_wheel_motor",
+    "right_wheel_motor"
+  ],
+  "results": {
+    "drop": {
+      "initial_root_pos_m": [
+        -3.8430094718933105e-05,
+        -1.7404556274414062e-05,
+        0.2532041370868683
+      ],
+      "root_pos_m": [
+        0.10901030898094177,
+        -0.004351139068603516,
+        0.10068579763174057
+      ],
+      "drive_pos_rad": [
+        -0.06985645741224289,
+        -0.9939241409301758,
+        0.07540681213140488,
+        0.9876662492752075,
+        2.316891670227051,
+        -2.0349748134613037
+      ],
+      "peak_closure_anchor_distance_m": 0.0004423755621357651,
+      "peak_transmission_difference_rad": 0.0001777075231075287,
+      "peak_joint_speed": 8.646722793579102,
+      "first_step_drive_speed": [
+        0.03290148451924324,
+        -0.06390631198883057,
+        -1.2259039878845215,
+        1.941723346710205,
+        0.044253893196582794,
+        -1.3566632270812988
+      ],
+      "first_step_contacts": [
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g009_collision/left_shin_g009_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g019_collision/left_shin_g019_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/mesh_e7fca6087e57/mesh_e7fca6087e57"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_wheel/collisions/left_wheel_tire_collision/left_wheel_tire_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/mesh_8b4a5ecdb09e/mesh_8b4a5ecdb09e"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g014_collision/right_shin_g014_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g023_collision/right_shin_g023_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_wheel/collisions/right_wheel_tire_collision/right_wheel_tire_collision"
+        ],
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "self_contact_pairs": [
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "wheels_with_ground_contact": [
+        "left_wheel_tire_collision",
+        "right_wheel_tire_collision"
+      ]
+    },
+    "motor_0": {
+      "initial_root_pos_m": [
+        -3.8430094718933105e-05,
+        -1.7404556274414062e-05,
+        0.2532041370868683
+      ],
+      "root_pos_m": [
+        -0.017939932644367218,
+        -0.0036715716123580933,
+        0.11201765388250351
+      ],
+      "drive_pos_rad": [
+        0.6642499566078186,
+        -0.2667561173439026,
+        -0.5291792750358582,
+        0.3970593512058258,
+        -0.4823342561721802,
+        -1.5362308025360107
+      ],
+      "peak_closure_anchor_distance_m": 0.0004636777818154588,
+      "peak_transmission_difference_rad": 1.5020370483398438e-05,
+      "peak_joint_speed": 8.97657299041748,
+      "first_step_drive_speed": [
+        0.08941282331943512,
+        -0.05701778456568718,
+        -1.2368117570877075,
+        1.9348599910736084,
+        0.03998079150915146,
+        -1.3606022596359253
+      ],
+      "first_step_contacts": [
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g009_collision/left_shin_g009_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g019_collision/left_shin_g019_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/mesh_e7fca6087e57/mesh_e7fca6087e57"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_wheel/collisions/left_wheel_tire_collision/left_wheel_tire_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/mesh_8b4a5ecdb09e/mesh_8b4a5ecdb09e"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g014_collision/right_shin_g014_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g023_collision/right_shin_g023_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_wheel/collisions/right_wheel_tire_collision/right_wheel_tire_collision"
+        ],
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "self_contact_pairs": [
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "wheels_with_ground_contact": [
+        "left_wheel_tire_collision",
+        "right_wheel_tire_collision"
+      ]
+    },
+    "motor_1": {
+      "initial_root_pos_m": [
+        -3.8430094718933105e-05,
+        -1.7404556274414062e-05,
+        0.2532041370868683
+      ],
+      "root_pos_m": [
+        0.01842459663748741,
+        -0.004480600357055664,
+        0.10009622573852539
+      ],
+      "drive_pos_rad": [
+        0.5398350358009338,
+        -0.41190677881240845,
+        -0.39985063672065735,
+        0.5213145613670349,
+        0.10642384737730026,
+        -1.8282862901687622
+      ],
+      "peak_closure_anchor_distance_m": 0.0004410620178964701,
+      "peak_transmission_difference_rad": 1.3321638107299805e-05,
+      "peak_joint_speed": 8.598867416381836,
+      "first_step_drive_speed": [
+        0.02458777278661728,
+        0.01903381571173668,
+        -1.2351408004760742,
+        1.9308077096939087,
+        -0.01716819778084755,
+        -1.3573248386383057
+      ],
+      "first_step_contacts": [
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g009_collision/left_shin_g009_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g019_collision/left_shin_g019_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/mesh_e7fca6087e57/mesh_e7fca6087e57"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_wheel/collisions/left_wheel_tire_collision/left_wheel_tire_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/mesh_8b4a5ecdb09e/mesh_8b4a5ecdb09e"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g014_collision/right_shin_g014_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g023_collision/right_shin_g023_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_wheel/collisions/right_wheel_tire_collision/right_wheel_tire_collision"
+        ],
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "self_contact_pairs": [
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "wheels_with_ground_contact": [
+        "left_wheel_tire_collision",
+        "right_wheel_tire_collision"
+      ]
+    },
+    "motor_2": {
+      "initial_root_pos_m": [
+        -3.8430094718933105e-05,
+        -1.7404556274414062e-05,
+        0.2532041370868683
+      ],
+      "root_pos_m": [
+        0.07703530043363571,
+        -0.003549233078956604,
+        0.13160744309425354
+      ],
+      "drive_pos_rad": [
+        -0.4119313359260559,
+        -1.3436821699142456,
+        0.42135968804359436,
+        1.3326462507247925,
+        2.409409523010254,
+        -3.9652559757232666
+      ],
+      "peak_closure_anchor_distance_m": 0.0004146489268915129,
+      "peak_transmission_difference_rad": 0.00014698505401611328,
+      "peak_joint_speed": 439.4746398925781,
+      "first_step_drive_speed": [
+        0.027014128863811493,
+        -0.07081155478954315,
+        -1.1627094745635986,
+        1.946807622909546,
+        0.04210503771901131,
+        -1.358277678489685
+      ],
+      "first_step_contacts": [
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g009_collision/left_shin_g009_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g019_collision/left_shin_g019_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/mesh_e7fca6087e57/mesh_e7fca6087e57"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_wheel/collisions/left_wheel_tire_collision/left_wheel_tire_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/mesh_8b4a5ecdb09e/mesh_8b4a5ecdb09e"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g014_collision/right_shin_g014_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g023_collision/right_shin_g023_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_wheel/collisions/right_wheel_tire_collision/right_wheel_tire_collision"
+        ],
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "self_contact_pairs": [
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "wheels_with_ground_contact": [
+        "left_wheel_tire_collision",
+        "right_wheel_tire_collision"
+      ]
+    },
+    "motor_3": {
+      "initial_root_pos_m": [
+        -3.8430094718933105e-05,
+        -1.7404556274414062e-05,
+        0.2532041370868683
+      ],
+      "root_pos_m": [
+        0.07725454121828079,
+        -0.0060403794050216675,
+        0.12672413885593414
+      ],
+      "drive_pos_rad": [
+        -0.36850854754447937,
+        -1.3047294616699219,
+        0.3770669102668762,
+        1.2951024770736694,
+        2.364698648452759,
+        -0.7839792370796204
+      ],
+      "peak_closure_anchor_distance_m": 0.00043045250246986466,
+      "peak_transmission_difference_rad": 5.924701690673828e-05,
+      "peak_joint_speed": 46.691246032714844,
+      "first_step_drive_speed": [
+        0.023770982399582863,
+        -0.07067328691482544,
+        -1.2191746234893799,
+        2.0318617820739746,
+        0.04127376526594162,
+        -1.415358066558838
+      ],
+      "first_step_contacts": [
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g009_collision/left_shin_g009_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g019_collision/left_shin_g019_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/mesh_e7fca6087e57/mesh_e7fca6087e57"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_wheel/collisions/left_wheel_tire_collision/left_wheel_tire_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/mesh_8b4a5ecdb09e/mesh_8b4a5ecdb09e"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g014_collision/right_shin_g014_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g023_collision/right_shin_g023_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_wheel/collisions/right_wheel_tire_collision/right_wheel_tire_collision"
+        ],
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "self_contact_pairs": [
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "wheels_with_ground_contact": [
+        "left_wheel_tire_collision",
+        "right_wheel_tire_collision"
+      ]
+    },
+    "motor_4": {
+      "initial_root_pos_m": [
+        -3.8430094718933105e-05,
+        -1.7404556274414062e-05,
+        0.2532041370868683
+      ],
+      "root_pos_m": [
+        0.036979567259550095,
+        -0.01224510371685028,
+        0.13617487251758575
+      ],
+      "drive_pos_rad": [
+        -0.27313491702079773,
+        -1.2036268711090088,
+        -0.06673313677310944,
+        0.8614721894264221,
+        -0.22631138563156128,
+        -1.714593529701233
+      ],
+      "peak_closure_anchor_distance_m": 0.00044739845751728366,
+      "peak_transmission_difference_rad": 0.00014016777276992798,
+      "peak_joint_speed": 110.85820007324219,
+      "first_step_drive_speed": [
+        0.023832635954022408,
+        -0.11463615298271179,
+        -1.2282845973968506,
+        1.9412161111831665,
+        4.402320861816406,
+        -1.3581056594848633
+      ],
+      "first_step_contacts": [
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g009_collision/left_shin_g009_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g019_collision/left_shin_g019_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/mesh_e7fca6087e57/mesh_e7fca6087e57"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_wheel/collisions/left_wheel_tire_collision/left_wheel_tire_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/mesh_8b4a5ecdb09e/mesh_8b4a5ecdb09e"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g014_collision/right_shin_g014_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g023_collision/right_shin_g023_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_wheel/collisions/right_wheel_tire_collision/right_wheel_tire_collision"
+        ],
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "self_contact_pairs": [
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "wheels_with_ground_contact": [
+        "left_wheel_tire_collision",
+        "right_wheel_tire_collision"
+      ]
+    },
+    "motor_5": {
+      "initial_root_pos_m": [
+        -3.8430094718933105e-05,
+        -1.7404556274414062e-05,
+        0.2532041370868683
+      ],
+      "root_pos_m": [
+        -0.002264641225337982,
+        0.018273815512657166,
+        0.12211084365844727
+      ],
+      "drive_pos_rad": [
+        0.024035116657614708,
+        -0.9250290393829346,
+        -0.9221196174621582,
+        -0.011527332477271557,
+        2.0421385765075684,
+        -1.3337386846542358
+      ],
+      "peak_closure_anchor_distance_m": 0.0004878398442938354,
+      "peak_transmission_difference_rad": 1.6748905181884766e-05,
+      "peak_joint_speed": 110.38761901855469,
+      "first_step_drive_speed": [
+        0.02925087697803974,
+        -0.0645466148853302,
+        -1.2303149700164795,
+        1.8865975141525269,
+        0.04210648313164711,
+        3.009042739868164
+      ],
+      "first_step_contacts": [
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g009_collision/left_shin_g009_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g019_collision/left_shin_g019_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/mesh_e7fca6087e57/mesh_e7fca6087e57"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_wheel/collisions/left_wheel_tire_collision/left_wheel_tire_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/mesh_8b4a5ecdb09e/mesh_8b4a5ecdb09e"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g014_collision/right_shin_g014_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g023_collision/right_shin_g023_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_wheel/collisions/right_wheel_tire_collision/right_wheel_tire_collision"
+        ],
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "self_contact_pairs": [
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "wheels_with_ground_contact": [
+        "left_wheel_tire_collision",
+        "right_wheel_tire_collision"
+      ]
+    },
+    "forward": {
+      "initial_root_pos_m": [
+        -3.8430094718933105e-05,
+        -1.7404556274414062e-05,
+        0.2532041370868683
+      ],
+      "root_pos_m": [
+        -0.12526248395442963,
+        -0.007739663124084473,
+        0.06816720962524414
+      ],
+      "drive_pos_rad": [
+        1.417482852935791,
+        0.9261926412582397,
+        -1.3784786462783813,
+        -0.6487463116645813,
+        3.185408592224121,
+        -0.8851813673973083
+      ],
+      "peak_closure_anchor_distance_m": 0.00045577246840868506,
+      "peak_transmission_difference_rad": 2.7887988835573196e-05,
+      "peak_joint_speed": 329.06298828125,
+      "first_step_drive_speed": [
+        0.030787283554673195,
+        -0.01138337329030037,
+        -1.2288017272949219,
+        1.8853949308395386,
+        -4.320394039154053,
+        3.010232925415039
+      ],
+      "first_step_contacts": [
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g009_collision/left_shin_g009_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/left_shin_g019_collision/left_shin_g019_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_shin/collisions/mesh_e7fca6087e57/mesh_e7fca6087e57"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/left_wheel/collisions/left_wheel_tire_collision/left_wheel_tire_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/mesh_8b4a5ecdb09e/mesh_8b4a5ecdb09e"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g014_collision/right_shin_g014_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_shin/collisions/right_shin_g023_collision/right_shin_g023_collision"
+        ],
+        [
+          "/World/Ground/collisionPlane",
+          "/World/Robot/base/right_wheel/collisions/right_wheel_tire_collision/right_wheel_tire_collision"
+        ],
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "self_contact_pairs": [
+        [
+          "/World/Robot/base/left_shin/collisions/mesh_9f61a7932e6f/mesh_9f61a7932e6f",
+          "/World/Robot/base/left_thigh/collisions/mesh_dc7bdc6adb32/mesh_dc7bdc6adb32"
+        ],
+        [
+          "/World/Robot/base/right_shin/collisions/mesh_d82343437f0f/mesh_d82343437f0f",
+          "/World/Robot/base/right_thigh/collisions/mesh_305aa7eb7abb/mesh_305aa7eb7abb"
+        ]
+      ],
+      "wheels_with_ground_contact": [
+        "left_wheel_tire_collision",
+        "right_wheel_tire_collision"
+      ]
+    }
+  }
+}

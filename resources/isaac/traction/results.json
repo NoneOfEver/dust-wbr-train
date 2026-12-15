@@ -1,0 +1,1522 @@
+{
+  "isaac_legs_neutral": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.15315541625022888,
+    "initial_pitch_deg": 39.601555910507614,
+    "end_base_height_m": 0.14755797386169434,
+    "max_abs_pitch_deg": 39.601555910507614,
+    "base_dx_m": -0.003575533628463745,
+    "com_dx_m": -0.005556024610996246,
+    "axle_dx_m": 0.00082436203956604,
+    "wheel_longitudinal_impulse_ns": 0.0,
+    "other_longitudinal_impulse_ns": -0.34813727670847716,
+    "shin_longitudinal_impulse_ns": -2.693763665047013,
+    "wheel_normal_impulse_ns": 0.0,
+    "other_normal_impulse_ns": 71.21012435746907,
+    "com_momentum_change_ns": -0.3297123871743679,
+    "wheel_impulse_com_dx_m": 0.0,
+    "other_impulse_com_dx_m": -0.023005667328318706,
+    "initial_velocity_com_dx_m": 0.016353651881217957,
+    "first_other_ground_load_time_s": 0.0020000000000000018,
+    "first_low_wheel_load_time_s": 0.010000000000000009,
+    "left_tpu_first_120ms_impulse_ns": 0.7053277049321152,
+    "right_tpu_first_120ms_impulse_ns": 32.22043257521655,
+    "left_tpu_max_reported_penetration_m": 9.641051292419434e-06,
+    "right_tpu_max_reported_penetration_m": 0.00031960010528564453,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -1.0081098545356133,
+        "shin_longitudinal_impulse_ns": 0.004729965952555926,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 5.619008951259852
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.12096705047934281,
+        "shin_longitudinal_impulse_ns": 0.542777393957155,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 6.203951011818793
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.35335814084923356,
+        "shin_longitudinal_impulse_ns": 0.7232496986015251,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 6.075753182026092
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.19368914732156364,
+        "shin_longitudinal_impulse_ns": 0.2528215326177601,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 6.02884020710224
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.005425790432842373,
+        "shin_longitudinal_impulse_ns": -1.1763858037167894,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.812919656316526
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -0.006705503324029749,
+        "shin_longitudinal_impulse_ns": -1.0767557015589593,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.821405793545836
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -0.007563650298513025,
+        "shin_longitudinal_impulse_ns": -1.00727138262473,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.820160349050258
+      }
+    }
+  },
+  "isaac_openloop_forward": {
+    "duration_s": 0.498,
+    "initial_base_height_m": 0.2534303665161133,
+    "initial_pitch_deg": -0.002112715415217903,
+    "end_base_height_m": 0.05117624253034592,
+    "max_abs_pitch_deg": 12.428716302787546,
+    "base_dx_m": -0.11337360739707947,
+    "com_dx_m": -0.08824357390403748,
+    "axle_dx_m": 0.12134193629026413,
+    "wheel_longitudinal_impulse_ns": 2.79395182814795,
+    "other_longitudinal_impulse_ns": -3.6276641799223865,
+    "shin_longitudinal_impulse_ns": -10.932734492229422,
+    "wheel_normal_impulse_ns": 3.8588770666326297,
+    "other_normal_impulse_ns": 57.327771567321946,
+    "com_momentum_change_ns": -0.4424455091357231,
+    "wheel_impulse_com_dx_m": 0.09678699290082905,
+    "other_impulse_com_dx_m": -0.18521224674758027,
+    "initial_velocity_com_dx_m": -1.8551945686340332e-06,
+    "first_other_ground_load_time_s": 0.13,
+    "first_low_wheel_load_time_s": 0.15,
+    "left_tpu_first_120ms_impulse_ns": 0.9552303735938548,
+    "right_tpu_first_120ms_impulse_ns": 18.039073114845234,
+    "left_tpu_max_reported_penetration_m": 0.00010495632886886597,
+    "right_tpu_max_reported_penetration_m": 0.00031960010528564453,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.46005596989422526,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 0.7285650314846445,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.37061362284554,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 1.8390113618144335,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 0.9632822354081851,
+        "other_longitudinal_impulse_ns": -0.4173002052496464,
+        "shin_longitudinal_impulse_ns": -0.4173002052496464,
+        "wheel_normal_impulse_ns": 1.2913006733335521,
+        "other_normal_impulse_ns": 0.5582787750480533
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -6.755566142315641,
+        "shin_longitudinal_impulse_ns": -6.755566142315641,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 22.69636944074203
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -1.0994663021881035,
+        "shin_longitudinal_impulse_ns": -1.0994663021881035,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 4.895602327109286
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 2.1809569295927576,
+        "shin_longitudinal_impulse_ns": -1.898654913889387,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 17.38906563594677
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 2.4637115402382457,
+        "shin_longitudinal_impulse_ns": -0.7617469285866444,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.788455388475798
+      }
+    }
+  },
+  "isaac_openloop_neutral": {
+    "duration_s": 0.498,
+    "initial_base_height_m": 0.2534288167953491,
+    "initial_pitch_deg": -0.001695026147775544,
+    "end_base_height_m": 0.10038036108016968,
+    "max_abs_pitch_deg": 4.407331376061715,
+    "base_dx_m": 0.10847042500972748,
+    "com_dx_m": 0.09900061413645744,
+    "axle_dx_m": 0.02753598615527153,
+    "wheel_longitudinal_impulse_ns": 0.05139985859553475,
+    "other_longitudinal_impulse_ns": 0.48248954061477933,
+    "shin_longitudinal_impulse_ns": 6.004095616511653,
+    "wheel_normal_impulse_ns": 1.4455554555614225,
+    "other_normal_impulse_ns": 57.631829109492706,
+    "com_momentum_change_ns": 0.573701798915863,
+    "wheel_impulse_com_dx_m": 0.0018525010323767078,
+    "other_impulse_com_dx_m": 0.09709886023779181,
+    "initial_velocity_com_dx_m": 0.0,
+    "first_other_ground_load_time_s": 0.11,
+    "first_low_wheel_load_time_s": 0.012,
+    "left_tpu_first_120ms_impulse_ns": 0.6327949174196988,
+    "right_tpu_first_120ms_impulse_ns": 16.880241789173684,
+    "left_tpu_max_reported_penetration_m": 0.00010547786951065063,
+    "right_tpu_max_reported_penetration_m": 0.00031960010528564453,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.015324422944895,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 0.4345159321099037,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 0.03479942796306312,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 0.8749797681935271,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 0.0012760076875766302,
+        "other_longitudinal_impulse_ns": 0.8035341337640602,
+        "shin_longitudinal_impulse_ns": 0.8035341337640602,
+        "wheel_normal_impulse_ns": 0.1360597552579916,
+        "other_normal_impulse_ns": 1.4657937050036391
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.7834682450751043,
+        "shin_longitudinal_impulse_ns": 0.7834682450751043,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 23.797223546909734
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 1.3805583489947206,
+        "shin_longitudinal_impulse_ns": 1.3805583489947206,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 6.579887465226677
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 2.87044219831357,
+        "shin_longitudinal_impulse_ns": 2.87044219831357,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.684698526271347
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -5.355513385532676,
+        "shin_longitudinal_impulse_ns": 0.16609269036419758,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 14.10422586608131
+      }
+    }
+  },
+  "isaac_openloop_no_tpu": {
+    "duration_s": 0.498,
+    "initial_base_height_m": 0.253548800945282,
+    "initial_pitch_deg": -0.0004005423511940355,
+    "end_base_height_m": 0.05270441621541977,
+    "max_abs_pitch_deg": 10.49571568664185,
+    "base_dx_m": -0.11126189678907394,
+    "com_dx_m": -0.05588894337415695,
+    "axle_dx_m": 0.3103118799626827,
+    "wheel_longitudinal_impulse_ns": 2.991499269546409,
+    "other_longitudinal_impulse_ns": -3.9089402270098144,
+    "shin_longitudinal_impulse_ns": -2.6179236354260396,
+    "wheel_normal_impulse_ns": 4.269910720554778,
+    "other_normal_impulse_ns": 54.05375732246311,
+    "com_momentum_change_ns": -0.9163691774010658,
+    "wheel_impulse_com_dx_m": 0.0993632441993183,
+    "other_impulse_com_dx_m": -0.15556572292644733,
+    "initial_velocity_com_dx_m": 3.7103891372680664e-06,
+    "first_other_ground_load_time_s": 0.116,
+    "first_low_wheel_load_time_s": 0.118,
+    "left_tpu_first_120ms_impulse_ns": 0.0,
+    "right_tpu_first_120ms_impulse_ns": 0.0,
+    "left_tpu_max_reported_penetration_m": 0.0,
+    "right_tpu_max_reported_penetration_m": 0.0,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 1.1751547675598708,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 1.5672036047662647,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.1419043865856393,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 1.5225474586779408,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 0.3539438960614948,
+        "other_longitudinal_impulse_ns": -0.6992635914408316,
+        "shin_longitudinal_impulse_ns": -0.6992635914408316,
+        "wheel_normal_impulse_ns": 0.4632870186508542,
+        "other_normal_impulse_ns": 0.932574650182113
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -0.7071489159006183,
+        "shin_longitudinal_impulse_ns": -1.1692275764558357,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 4.300370477467748
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -5.884645107546755,
+        "shin_longitudinal_impulse_ns": -1.4465860658674501e-05,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 26.008659216052884
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 2.412261726781186,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 10.512024674746973
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.32049621933940375,
+        "other_longitudinal_impulse_ns": 0.9698556610972054,
+        "shin_longitudinal_impulse_ns": -0.7494180016687134,
+        "wheel_normal_impulse_ns": 0.7168726384597186,
+        "other_normal_impulse_ns": 12.300128304013398
+      }
+    }
+  },
+  "isaac_openloop_soft_tpu": {
+    "duration_s": 0.498,
+    "initial_base_height_m": 0.25354716181755066,
+    "initial_pitch_deg": -0.0004192147935508823,
+    "end_base_height_m": 0.05761626362800598,
+    "max_abs_pitch_deg": 9.627619739344242,
+    "base_dx_m": -0.081904336810112,
+    "com_dx_m": -0.04869119077920914,
+    "axle_dx_m": 0.22234876081347466,
+    "wheel_longitudinal_impulse_ns": 2.707829653090237,
+    "other_longitudinal_impulse_ns": -3.4305365052737686,
+    "shin_longitudinal_impulse_ns": -6.973443540444881,
+    "wheel_normal_impulse_ns": 3.6800033655682416,
+    "other_normal_impulse_ns": 55.21282810424432,
+    "com_momentum_change_ns": -0.7673755511641502,
+    "wheel_impulse_com_dx_m": 0.09824383600008448,
+    "other_impulse_com_dx_m": -0.14695992911619832,
+    "initial_velocity_com_dx_m": 3.7103891372680664e-06,
+    "first_other_ground_load_time_s": 0.12,
+    "first_low_wheel_load_time_s": 0.124,
+    "left_tpu_first_120ms_impulse_ns": 0.006429404100506237,
+    "right_tpu_first_120ms_impulse_ns": 0.3810280462493636,
+    "left_tpu_max_reported_penetration_m": 0.005342686548829079,
+    "right_tpu_max_reported_penetration_m": 0.004517711699008942,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 1.086122373450974,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 1.5262224862056648,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.145347151414727,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 1.5271348674260425,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 0.4763601282245355,
+        "other_longitudinal_impulse_ns": -0.6400908585941348,
+        "shin_longitudinal_impulse_ns": -0.6400908585941348,
+        "wheel_normal_impulse_ns": 0.6266460119365345,
+        "other_normal_impulse_ns": 0.8534442728837781
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -3.106666383532271,
+        "shin_longitudinal_impulse_ns": -3.1246202602238906,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 6.584729013758887
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -3.2848922377706526,
+        "shin_longitudinal_impulse_ns": -2.40051432908604,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 23.600014549996185
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 1.6673665693021114,
+        "shin_longitudinal_impulse_ns": -0.6841555580097298,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 12.485303212824276
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 1.9337464053211795,
+        "shin_longitudinal_impulse_ns": -0.12406253453108645,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.689337054781191
+      }
+    }
+  },
+  "isaac_released_forward": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.21243152022361755,
+    "initial_pitch_deg": 1.4601692567728575,
+    "end_base_height_m": 0.23372939229011536,
+    "max_abs_pitch_deg": 23.94414523118718,
+    "base_dx_m": 0.2667243555188179,
+    "com_dx_m": 0.25963227450847626,
+    "axle_dx_m": 0.3289192467927933,
+    "wheel_longitudinal_impulse_ns": 15.338137276224757,
+    "other_longitudinal_impulse_ns": -10.132527051435332,
+    "shin_longitudinal_impulse_ns": -10.132527051435332,
+    "wheel_normal_impulse_ns": 52.110735071200565,
+    "other_normal_impulse_ns": 19.531528019286924,
+    "com_momentum_change_ns": 5.214844275265932,
+    "wheel_impulse_com_dx_m": 0.3704126557087946,
+    "other_impulse_com_dx_m": -0.11087465492959621,
+    "initial_velocity_com_dx_m": 6.370246410369873e-05,
+    "first_other_ground_load_time_s": 0.376,
+    "first_low_wheel_load_time_s": 0.376,
+    "left_tpu_first_120ms_impulse_ns": 0.7066023380098696,
+    "right_tpu_first_120ms_impulse_ns": 32.151890879829395,
+    "left_tpu_max_reported_penetration_m": 9.641051292419434e-06,
+    "right_tpu_max_reported_penetration_m": 0.00031960010528564453,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.458232452610525,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.8587468842379895,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.2735062905352588,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.886913143094709,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 1.6674233612166436,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.017601968553651,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 1.663139215560232,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.139700398226531,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 3.2908120611012945,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 12.43693950491994,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 2.362031599887678,
+        "other_longitudinal_impulse_ns": -1.6752771866129563,
+        "shin_longitudinal_impulse_ns": -1.6752771866129563,
+        "wheel_normal_impulse_ns": 8.308860437992383,
+        "other_normal_impulse_ns": 2.233911516247507
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -5.063682359340955,
+        "shin_longitudinal_impulse_ns": -5.063682359340955,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.527196243015451
+      }
+    }
+  },
+  "isaac_supported_forward": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.21243152022361755,
+    "initial_pitch_deg": 1.4601692567728575,
+    "end_base_height_m": 0.22112905979156494,
+    "max_abs_pitch_deg": 1.8167537403924265,
+    "base_dx_m": 0.4262893870472908,
+    "com_dx_m": 0.42672020196914673,
+    "axle_dx_m": 0.45173974335193634,
+    "wheel_longitudinal_impulse_ns": 18.57268796057343,
+    "other_longitudinal_impulse_ns": 0.0,
+    "shin_longitudinal_impulse_ns": 0.0,
+    "wheel_normal_impulse_ns": 71.02083395512031,
+    "other_normal_impulse_ns": 0.0,
+    "com_momentum_change_ns": 18.57256293296814,
+    "wheel_impulse_com_dx_m": 0.42667030320227006,
+    "other_impulse_com_dx_m": 0.0,
+    "initial_velocity_com_dx_m": 6.258487701416016e-05,
+    "first_other_ground_load_time_s": null,
+    "first_low_wheel_load_time_s": null,
+    "left_tpu_first_120ms_impulse_ns": 0.7066023380098696,
+    "right_tpu_first_120ms_impulse_ns": 32.151890879829395,
+    "left_tpu_max_reported_penetration_m": 9.641051292419434e-06,
+    "right_tpu_max_reported_penetration_m": 0.00031960010528564453,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.4174010984481247,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.091600662453115,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.2611175598347908,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.158866359258856,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 1.6943876879590691,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.98150301405074,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 1.6992215970819027,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.797117112157979,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 3.3837380645115602,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.53380485972659,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 3.3745680384216503,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.756149330595044,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 3.3722839909593896,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.86327251565217,
+        "other_normal_impulse_ns": 0.0
+      }
+    }
+  },
+  "isaac_supported_neutral": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.21243152022361755,
+    "initial_pitch_deg": 1.4601692567728575,
+    "end_base_height_m": 0.21261514723300934,
+    "max_abs_pitch_deg": 1.4747900165986638,
+    "base_dx_m": 1.5124678611755371e-05,
+    "com_dx_m": 9.298324584960938e-06,
+    "axle_dx_m": -4.1350722312927246e-05,
+    "wheel_longitudinal_impulse_ns": -0.0010443948047757455,
+    "other_longitudinal_impulse_ns": 0.0,
+    "shin_longitudinal_impulse_ns": 0.0,
+    "wheel_normal_impulse_ns": 71.00873843370141,
+    "other_normal_impulse_ns": 0.0,
+    "com_momentum_change_ns": -0.0006286650896072388,
+    "wheel_impulse_com_dx_m": -3.6574462699388114e-05,
+    "other_impulse_com_dx_m": 0.0,
+    "initial_velocity_com_dx_m": 3.3527612686157227e-05,
+    "first_other_ground_load_time_s": null,
+    "first_low_wheel_load_time_s": null,
+    "left_tpu_first_120ms_impulse_ns": 0.7066023380098696,
+    "right_tpu_first_120ms_impulse_ns": 32.151890879829395,
+    "left_tpu_max_reported_penetration_m": 9.641051292419434e-06,
+    "right_tpu_max_reported_penetration_m": 0.00031960010528564453,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": -0.0005130164362468202,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.967157000234998,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 3.5902428972669e-06,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.941359802836471,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": -0.00026970767681003987,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.914744174472338,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": -0.00017514001115442445,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.901133329348383,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 0.00025525683087267094,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.804182555038757,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": -0.00017975642998621384,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.824243657552639,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.00021531932985958274,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.831017054525512,
+        "other_normal_impulse_ns": 0.0
+      }
+    }
+  },
+  "isaac_supported_no_tpu": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.21245673298835754,
+    "initial_pitch_deg": 1.4594805715251622,
+    "end_base_height_m": 0.22112849354743958,
+    "max_abs_pitch_deg": 1.8167328124184103,
+    "base_dx_m": 0.426276758313179,
+    "com_dx_m": 0.42671242356300354,
+    "axle_dx_m": 0.451726458966732,
+    "wheel_longitudinal_impulse_ns": 18.572874392806682,
+    "other_longitudinal_impulse_ns": 0.0,
+    "shin_longitudinal_impulse_ns": 0.0,
+    "wheel_normal_impulse_ns": 71.02648179547691,
+    "other_normal_impulse_ns": 0.0,
+    "com_momentum_change_ns": 18.572675194591284,
+    "wheel_impulse_com_dx_m": 0.42668304333843426,
+    "other_impulse_com_dx_m": 0.0,
+    "initial_velocity_com_dx_m": 5.6996941566467285e-05,
+    "first_other_ground_load_time_s": null,
+    "first_low_wheel_load_time_s": null,
+    "left_tpu_first_120ms_impulse_ns": 0.0,
+    "right_tpu_first_120ms_impulse_ns": 0.0,
+    "left_tpu_max_reported_penetration_m": 0.0,
+    "right_tpu_max_reported_penetration_m": 0.0,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.41776676563348636,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.092746649129159,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.26102855500017,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.16220353434974,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 1.6945022491501818,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.982614821629892,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 1.6991398037580956,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.797799189400674,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 3.383475680340225,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.5349086098624,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 3.3749909526046724,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.753385863800656,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 3.371697556719165,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.863501011325301,
+        "other_normal_impulse_ns": 0.0
+      }
+    }
+  },
+  "isaac_supported_reverse": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.21243152022361755,
+    "initial_pitch_deg": 1.4601692567728575,
+    "end_base_height_m": 0.20704396069049835,
+    "max_abs_pitch_deg": 3.674088639467084,
+    "base_dx_m": -0.3553699180483818,
+    "com_dx_m": -0.3562524616718292,
+    "axle_dx_m": -0.3720298260450363,
+    "wheel_longitudinal_impulse_ns": -18.65256504975845,
+    "other_longitudinal_impulse_ns": 3.7372628430502823,
+    "shin_longitudinal_impulse_ns": 3.7372628430502823,
+    "wheel_normal_impulse_ns": 66.27056738783034,
+    "other_normal_impulse_ns": 4.7103652128554865,
+    "com_momentum_change_ns": -14.883466377854347,
+    "wheel_impulse_com_dx_m": -0.42821749223772193,
+    "other_impulse_com_dx_m": 0.07084721206794048,
+    "initial_velocity_com_dx_m": 4.470348358154297e-06,
+    "first_other_ground_load_time_s": 0.16800000000000004,
+    "first_low_wheel_load_time_s": null,
+    "left_tpu_first_120ms_impulse_ns": 0.7066023380098696,
+    "right_tpu_first_120ms_impulse_ns": 32.151890879829395,
+    "left_tpu_max_reported_penetration_m": 9.641051292419434e-06,
+    "right_tpu_max_reported_penetration_m": 0.00031960010528564453,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": -0.4182729400845896,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.846260407430579,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": -1.2625792886718612,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.710054463344165,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": -1.695299097351998,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.820186230406092,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": -1.719985940782675,
+        "other_longitudinal_impulse_ns": 0.4834937259393346,
+        "shin_longitudinal_impulse_ns": 0.4834937259393346,
+        "wheel_normal_impulse_ns": 5.562029479432034,
+        "other_normal_impulse_ns": 0.6215442112696207
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": -3.386666589287916,
+        "other_longitudinal_impulse_ns": 0.8036971777399551,
+        "shin_longitudinal_impulse_ns": 0.8036971777399551,
+        "wheel_normal_impulse_ns": 11.016706075868107,
+        "other_normal_impulse_ns": 1.0093371396792556
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": -3.388803016400554,
+        "other_longitudinal_impulse_ns": 0.7894765370308362,
+        "shin_longitudinal_impulse_ns": 0.7894765370308362,
+        "wheel_normal_impulse_ns": 10.789012527034792,
+        "other_normal_impulse_ns": 0.9804819957188715
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": -3.387364614274712,
+        "other_longitudinal_impulse_ns": 0.812551493387352,
+        "shin_longitudinal_impulse_ns": 0.812551493387352,
+        "wheel_normal_impulse_ns": 10.7579363267229,
+        "other_normal_impulse_ns": 1.0276653284344845
+      }
+    }
+  },
+  "isaac_supported_soft_tpu": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.21245646476745605,
+    "initial_pitch_deg": 1.4594422459998246,
+    "end_base_height_m": 0.22112831473350525,
+    "max_abs_pitch_deg": 1.816734307273689,
+    "base_dx_m": 0.4262736663222313,
+    "com_dx_m": 0.4267122149467468,
+    "axle_dx_m": 0.45172665640711784,
+    "wheel_longitudinal_impulse_ns": 18.573176163896072,
+    "other_longitudinal_impulse_ns": 0.0,
+    "shin_longitudinal_impulse_ns": 0.0,
+    "wheel_normal_impulse_ns": 71.02676959248505,
+    "other_normal_impulse_ns": 0.0,
+    "com_momentum_change_ns": 18.572068981826305,
+    "wheel_impulse_com_dx_m": 0.4266886299614541,
+    "other_impulse_com_dx_m": 0.0,
+    "initial_velocity_com_dx_m": 6.034970283508301e-05,
+    "first_other_ground_load_time_s": null,
+    "first_low_wheel_load_time_s": null,
+    "left_tpu_first_120ms_impulse_ns": 0.0037724865719068507,
+    "right_tpu_first_120ms_impulse_ns": 0.4152655870830275,
+    "left_tpu_max_reported_penetration_m": 9.641051292419434e-06,
+    "right_tpu_max_reported_penetration_m": 0.00031960010528564453,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.41803816307655217,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.09339080717378,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.2607873168087413,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.161924760885614,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 1.6943943666185997,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.982722321031536,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 1.6994533186864638,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.798510420232196,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 3.3835944173930272,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.534437175100987,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 3.374565437788534,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.752957524705561,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 3.3722959407701314,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.86336291663786,
+        "other_normal_impulse_ns": 0.0
+      }
+    }
+  },
+  "mj_legs_neutral": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.15246857213757378,
+    "initial_pitch_deg": 39.46641521911615,
+    "end_base_height_m": 0.14745244544391917,
+    "max_abs_pitch_deg": 39.46641521911615,
+    "base_dx_m": -0.003494841040290589,
+    "com_dx_m": -0.005798104525036339,
+    "axle_dx_m": -0.0026134237404164123,
+    "wheel_longitudinal_impulse_ns": 0.0,
+    "other_longitudinal_impulse_ns": 1.4459472279068488,
+    "shin_longitudinal_impulse_ns": 9.123329509090098,
+    "wheel_normal_impulse_ns": 0.0,
+    "other_normal_impulse_ns": 72.08405814961452,
+    "com_momentum_change_ns": 1.4374155764717813,
+    "wheel_impulse_com_dx_m": 0.0,
+    "other_impulse_com_dx_m": 0.06624918011364604,
+    "initial_velocity_com_dx_m": -0.07162263961873125,
+    "first_other_ground_load_time_s": 0.0020000000000000018,
+    "first_low_wheel_load_time_s": 0.010000000000000009,
+    "left_tpu_first_120ms_impulse_ns": 42.956954983912354,
+    "right_tpu_first_120ms_impulse_ns": 41.59300657187285,
+    "left_tpu_max_reported_penetration_m": 0.000406523673889785,
+    "right_tpu_max_reported_penetration_m": 0.00040652367385736666,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.5920590814800601,
+        "shin_longitudinal_impulse_ns": 1.1562327504973835,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 6.360347799389934
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.6411856881375584,
+        "shin_longitudinal_impulse_ns": 1.0721382047539598,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 6.421927370916082
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.3359135755922629,
+        "shin_longitudinal_impulse_ns": 0.9433128813530056,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 6.192744754413308
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.06101001629430064,
+        "shin_longitudinal_impulse_ns": 0.8311964515685545,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 5.9602172866866
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -0.15952654801512778,
+        "shin_longitudinal_impulse_ns": 1.467084528395357,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.691139250108016
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -0.0556359194677584,
+        "shin_longitudinal_impulse_ns": 1.3406921581213873,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.781206142707967
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.022854922547943066,
+        "shin_longitudinal_impulse_ns": 1.2210169993499278,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.844584293547044
+      }
+    }
+  },
+  "mj_openloop_forward": {
+    "duration_s": 0.498,
+    "initial_base_height_m": 0.2535078522530103,
+    "initial_pitch_deg": -0.000796181681147839,
+    "end_base_height_m": 0.05037907203237294,
+    "max_abs_pitch_deg": 8.11522854476597,
+    "base_dx_m": -0.009420863213603203,
+    "com_dx_m": 0.0176750824729495,
+    "axle_dx_m": 0.23042910542547346,
+    "wheel_longitudinal_impulse_ns": 3.0767494683931074,
+    "other_longitudinal_impulse_ns": -2.4976743663541026,
+    "shin_longitudinal_impulse_ns": -12.328428401776248,
+    "wheel_normal_impulse_ns": 4.215501302129063,
+    "other_normal_impulse_ns": 53.91626610580016,
+    "com_momentum_change_ns": 0.5745583383547784,
+    "wheel_impulse_com_dx_m": 0.11344977015561174,
+    "other_impulse_com_dx_m": -0.09535210327989779,
+    "initial_velocity_com_dx_m": -1.5983195858076948e-06,
+    "first_other_ground_load_time_s": 0.106,
+    "first_low_wheel_load_time_s": 0.012,
+    "left_tpu_first_120ms_impulse_ns": 40.698084439709575,
+    "right_tpu_first_120ms_impulse_ns": 39.37267403412514,
+    "left_tpu_max_reported_penetration_m": 0.0005476231900187434,
+    "right_tpu_max_reported_penetration_m": 0.00040652367385736666,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 1.5563004531294722,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 2.521074542579573,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.3481118648424504,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 1.4945155550430813,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 0.17233715042118442,
+        "other_longitudinal_impulse_ns": -0.820052327243579,
+        "shin_longitudinal_impulse_ns": -0.820052327243579,
+        "wheel_normal_impulse_ns": 0.19991120450640787,
+        "other_normal_impulse_ns": 0.820052327243579
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -7.897684608050155,
+        "shin_longitudinal_impulse_ns": -7.897684608050155,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 13.24872908458757
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 5.168694658926569,
+        "shin_longitudinal_impulse_ns": -2.8264708111978245,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 17.262686714722015
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 3.458147207468572,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.511635776772222
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -2.4067792974555102,
+        "shin_longitudinal_impulse_ns": -0.7842206552846887,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.07316220247478
+      }
+    }
+  },
+  "mj_openloop_neutral": {
+    "duration_s": 0.498,
+    "initial_base_height_m": 0.25350739180432874,
+    "initial_pitch_deg": -0.0003758543754698465,
+    "end_base_height_m": 0.10408463699606389,
+    "max_abs_pitch_deg": 5.569420346091716,
+    "base_dx_m": 0.1025767657486853,
+    "com_dx_m": 0.09035296679653143,
+    "axle_dx_m": 0.016631597756176106,
+    "wheel_longitudinal_impulse_ns": 0.05969221846230523,
+    "other_longitudinal_impulse_ns": 0.11443871240653092,
+    "shin_longitudinal_impulse_ns": 8.443531575610209,
+    "wheel_normal_impulse_ns": 2.820770652594774,
+    "other_normal_impulse_ns": 56.155527767997704,
+    "com_momentum_change_ns": 0.17545865556757878,
+    "wheel_impulse_com_dx_m": 0.002295296824726768,
+    "other_impulse_com_dx_m": 0.08805375340139718,
+    "initial_velocity_com_dx_m": -3.6110128287525356e-07,
+    "first_other_ground_load_time_s": 0.116,
+    "first_low_wheel_load_time_s": 0.012,
+    "left_tpu_first_120ms_impulse_ns": 40.60977897402091,
+    "right_tpu_first_120ms_impulse_ns": 39.27322522111977,
+    "left_tpu_max_reported_penetration_m": 0.0004890113900807487,
+    "right_tpu_max_reported_penetration_m": 0.0004986720160815071,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.04427939638935063,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 1.8392089290536735,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 0.024017808714491422,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 0.7911936231247719,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": -0.008604986641536826,
+        "other_longitudinal_impulse_ns": 0.8465448395735437,
+        "shin_longitudinal_impulse_ns": 0.8465448395735437,
+        "wheel_normal_impulse_ns": 0.1903681004163287,
+        "other_normal_impulse_ns": 1.2699780409955899
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 1.4171615250974836,
+        "shin_longitudinal_impulse_ns": 1.4171615250974836,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 20.75896837558716
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 1.6683152718890917,
+        "shin_longitudinal_impulse_ns": 1.6683152718890917,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 9.795893727375327
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 2.8357602148588494,
+        "shin_longitudinal_impulse_ns": 2.8357602148588494,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 9.16630504200452
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -6.653343139012439,
+        "shin_longitudinal_impulse_ns": 1.6757497241912387,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 15.164382582035103
+      }
+    }
+  },
+  "mj_openloop_no_tpu": {
+    "duration_s": 0.498,
+    "initial_base_height_m": 0.2535489867944154,
+    "initial_pitch_deg": -0.00039999092160598984,
+    "end_base_height_m": 0.0581848004535488,
+    "max_abs_pitch_deg": 1.9640734946995726,
+    "base_dx_m": 0.008537532858963798,
+    "com_dx_m": 0.04696401095887738,
+    "axle_dx_m": 0.32683229946945885,
+    "wheel_longitudinal_impulse_ns": 3.0100232547541426,
+    "other_longitudinal_impulse_ns": -1.680409484109565,
+    "shin_longitudinal_impulse_ns": -3.5616391819907074,
+    "wheel_normal_impulse_ns": 3.358298611557068,
+    "other_normal_impulse_ns": 54.68822364603419,
+    "com_momentum_change_ns": 1.3096197779999144,
+    "wheel_impulse_com_dx_m": 0.11187141633241567,
+    "other_impulse_com_dx_m": -0.06400368353169039,
+    "initial_velocity_com_dx_m": 1.2720233795449065e-07,
+    "first_other_ground_load_time_s": 0.10200000000000001,
+    "first_low_wheel_load_time_s": 0.06,
+    "left_tpu_first_120ms_impulse_ns": 0.0,
+    "right_tpu_first_120ms_impulse_ns": 0.0,
+    "left_tpu_max_reported_penetration_m": 0.0,
+    "right_tpu_max_reported_penetration_m": 0.0,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 1.5579308503782834,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 1.7173731146598623,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.2836253518039533,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 1.462907382596676,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 0.16846705257190633,
+        "other_longitudinal_impulse_ns": -0.9281444476835806,
+        "shin_longitudinal_impulse_ns": -0.9281444476835806,
+        "wheel_normal_impulse_ns": 0.17801811430052955,
+        "other_normal_impulse_ns": 0.9281444476835806
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -2.425868690589783,
+        "shin_longitudinal_impulse_ns": -1.4772413077272182,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 5.360681393013927
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 0.47243813365640464,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 26.587782627135873
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": 1.6447012470654445,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 10.650741603612314
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 0.0,
+        "other_longitudinal_impulse_ns": -0.44353572655805085,
+        "shin_longitudinal_impulse_ns": -1.1562534265799085,
+        "wheel_normal_impulse_ns": 0.0,
+        "other_normal_impulse_ns": 11.160873574588491
+      }
+    }
+  },
+  "mj_released_forward": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.21286064989848724,
+    "initial_pitch_deg": 1.4351959675679684,
+    "end_base_height_m": 0.2353006842022381,
+    "max_abs_pitch_deg": 23.127352520019034,
+    "base_dx_m": 0.25278524228373384,
+    "com_dx_m": 0.24489339488200562,
+    "axle_dx_m": 0.3141614982186678,
+    "wheel_longitudinal_impulse_ns": 18.22542566660239,
+    "other_longitudinal_impulse_ns": -12.74281705361435,
+    "shin_longitudinal_impulse_ns": -12.74281705361435,
+    "wheel_normal_impulse_ns": 50.61140827481214,
+    "other_normal_impulse_ns": 20.920121514364475,
+    "com_momentum_change_ns": 5.480751522910782,
+    "wheel_impulse_com_dx_m": 0.38739194344417444,
+    "other_impulse_com_dx_m": -0.14260373022844955,
+    "initial_velocity_com_dx_m": 4.4640819008012755e-05,
+    "first_other_ground_load_time_s": 0.3580000000000001,
+    "first_low_wheel_load_time_s": 0.36,
+    "left_tpu_first_120ms_impulse_ns": 42.96087863223998,
+    "right_tpu_first_120ms_impulse_ns": 41.59682486888818,
+    "left_tpu_max_reported_penetration_m": 0.000406523673889785,
+    "right_tpu_max_reported_penetration_m": 0.00040652367385736666,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.45931053767609414,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.8568875738176605,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.277361931156772,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.8943656579093044,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 1.673339441044221,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.042830267431206,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 1.6685020074951549,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.177451793135155,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 3.2912086544046844,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 12.419537142349398,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 1.8666218770877976,
+        "other_longitudinal_impulse_ns": -3.440012535418714,
+        "shin_longitudinal_impulse_ns": -3.440012535418714,
+        "wheel_normal_impulse_ns": 6.231254622431747,
+        "other_normal_impulse_ns": 3.440012535418714
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 2.4874443649958526,
+        "other_longitudinal_impulse_ns": -4.288968854767983,
+        "shin_longitudinal_impulse_ns": -4.288968854767983,
+        "wheel_normal_impulse_ns": 2.4874443649958526,
+        "other_normal_impulse_ns": 10.828696874833417
+      }
+    }
+  },
+  "mj_supported_forward": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.21286064989848724,
+    "initial_pitch_deg": 1.4351959675679684,
+    "end_base_height_m": 0.22090582306521075,
+    "max_abs_pitch_deg": 1.8556613042659165,
+    "base_dx_m": 0.4297971841736803,
+    "com_dx_m": 0.428868696507674,
+    "axle_dx_m": 0.4538072592819851,
+    "wheel_longitudinal_impulse_ns": 18.671387818831064,
+    "other_longitudinal_impulse_ns": 0.0,
+    "shin_longitudinal_impulse_ns": 0.0,
+    "wheel_normal_impulse_ns": 71.01831665096924,
+    "other_normal_impulse_ns": 0.0,
+    "com_momentum_change_ns": 18.67080966511765,
+    "wheel_impulse_com_dx_m": 0.4288515337801707,
+    "other_impulse_com_dx_m": 0.0,
+    "initial_velocity_com_dx_m": 4.5662388913764174e-05,
+    "first_other_ground_load_time_s": null,
+    "first_low_wheel_load_time_s": null,
+    "left_tpu_first_120ms_impulse_ns": 42.96087863223998,
+    "right_tpu_first_120ms_impulse_ns": 41.59682486888818,
+    "left_tpu_max_reported_penetration_m": 0.000406523673889785,
+    "right_tpu_max_reported_penetration_m": 0.00040652367385736666,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.41874005569044104,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.084245365497082,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.2663350307810042,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.145049225532028,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 1.7033549032079578,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.967478300856999,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 1.708327772551129,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.797414861190953,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 3.4015896919220836,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.560738381184645,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 3.3931662583434634,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.768253618924522,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 3.3904800694974107,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.860380186087012,
+        "other_normal_impulse_ns": 0.0
+      }
+    }
+  },
+  "mj_supported_neutral": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.21286064989848724,
+    "initial_pitch_deg": 1.4351959675679684,
+    "end_base_height_m": 0.21302571196659495,
+    "max_abs_pitch_deg": 1.4484715465288915,
+    "base_dx_m": 2.885209918438098e-06,
+    "com_dx_m": -6.159148193407571e-07,
+    "axle_dx_m": -4.7987234336202556e-05,
+    "wheel_longitudinal_impulse_ns": -0.00036315031073451463,
+    "other_longitudinal_impulse_ns": 0.0,
+    "shin_longitudinal_impulse_ns": 0.0,
+    "wheel_normal_impulse_ns": 71.00741183489036,
+    "other_normal_impulse_ns": 0.0,
+    "com_momentum_change_ns": -0.00036011318858492763,
+    "wheel_impulse_com_dx_m": -1.685963295141025e-05,
+    "other_impulse_com_dx_m": 0.0,
+    "initial_velocity_com_dx_m": 1.6092462385569606e-05,
+    "first_other_ground_load_time_s": null,
+    "first_low_wheel_load_time_s": null,
+    "left_tpu_first_120ms_impulse_ns": 42.96087863223998,
+    "right_tpu_first_120ms_impulse_ns": 41.59682486888818,
+    "left_tpu_max_reported_penetration_m": 0.000406523673889785,
+    "right_tpu_max_reported_penetration_m": 0.00040652367385736666,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": -0.0001790718607844717,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.967527929288241,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": -0.0001549182575193058,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.939416743739376,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": -7.82742016592799e-05,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.913852472938468,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": -8.959181232695457e-06,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.901040890243883,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 5.685078212069428e-05,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.805350432852464,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 2.0845832634412533e-05,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.825388186040087,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": -1.2833166926355944e-05,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.829507582493727,
+        "other_normal_impulse_ns": 0.0
+      }
+    }
+  },
+  "mj_supported_no_tpu": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.2127931262990234,
+    "initial_pitch_deg": 1.4363300073926524,
+    "end_base_height_m": 0.22090675717906438,
+    "max_abs_pitch_deg": 1.8556637923316555,
+    "base_dx_m": 0.4298003661985588,
+    "com_dx_m": 0.42886755665352505,
+    "axle_dx_m": 0.4538139676824675,
+    "wheel_longitudinal_impulse_ns": 18.671373991236266,
+    "other_longitudinal_impulse_ns": 0.0,
+    "shin_longitudinal_impulse_ns": 0.0,
+    "wheel_normal_impulse_ns": 71.0101168692259,
+    "other_normal_impulse_ns": 0.0,
+    "com_momentum_change_ns": 18.670796471513707,
+    "wheel_impulse_com_dx_m": 0.42885091027617195,
+    "other_impulse_com_dx_m": 0.0,
+    "initial_velocity_com_dx_m": 4.510558472142767e-05,
+    "first_other_ground_load_time_s": null,
+    "first_low_wheel_load_time_s": null,
+    "left_tpu_first_120ms_impulse_ns": 0.0,
+    "right_tpu_first_120ms_impulse_ns": 0.0,
+    "left_tpu_max_reported_penetration_m": 0.0,
+    "right_tpu_max_reported_penetration_m": 0.0,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": 0.41872341299263466,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.0841910794504654,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": 1.2663288314211951,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 6.141345167408691,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": 1.7033568448554253,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.9637290482101175,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": 1.7083364508390757,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.795330638089283,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": 3.401596523700201,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.561011046738715,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": 3.3931618734217563,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.769585806893438,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": 3.390476557304394,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 11.860454127943727,
+        "other_normal_impulse_ns": 0.0
+      }
+    }
+  },
+  "mj_supported_reverse": {
+    "duration_s": 0.6,
+    "initial_base_height_m": 0.21286064989848724,
+    "initial_pitch_deg": 1.4351959675679684,
+    "end_base_height_m": 0.2087047417489853,
+    "max_abs_pitch_deg": 3.3164574218488223,
+    "base_dx_m": -0.31356845384889226,
+    "com_dx_m": -0.31276918341863,
+    "axle_dx_m": -0.3269402277172559,
+    "wheel_longitudinal_impulse_ns": -18.787495533882904,
+    "other_longitudinal_impulse_ns": 5.89155909850322,
+    "shin_longitudinal_impulse_ns": 5.89155909850322,
+    "wheel_normal_impulse_ns": 65.0606384868487,
+    "other_normal_impulse_ns": 5.89155909850322,
+    "com_momentum_change_ns": -12.895361919229346,
+    "wheel_impulse_com_dx_m": -0.431687157317064,
+    "other_impulse_com_dx_m": 0.11890254261728939,
+    "initial_velocity_com_dx_m": -1.3477552956997485e-05,
+    "first_other_ground_load_time_s": 0.15000000000000002,
+    "first_low_wheel_load_time_s": null,
+    "left_tpu_first_120ms_impulse_ns": 42.96087863223998,
+    "right_tpu_first_120ms_impulse_ns": 41.59682486888818,
+    "left_tpu_max_reported_penetration_m": 0.000406523673889785,
+    "right_tpu_max_reported_penetration_m": 0.00040652367385736666,
+    "phases": {
+      "0.00-0.05": {
+        "wheel_longitudinal_impulse_ns": -0.41914768983193534,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.851002925566254,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.05-0.10": {
+        "wheel_longitudinal_impulse_ns": -1.2671725945855576,
+        "other_longitudinal_impulse_ns": 0.0,
+        "shin_longitudinal_impulse_ns": 0.0,
+        "wheel_normal_impulse_ns": 5.72502591794681,
+        "other_normal_impulse_ns": 0.0
+      },
+      "0.10-0.15": {
+        "wheel_longitudinal_impulse_ns": -1.7210848003352102,
+        "other_longitudinal_impulse_ns": 0.11975459325202553,
+        "shin_longitudinal_impulse_ns": 0.11975459325202553,
+        "wheel_normal_impulse_ns": 5.773897217695521,
+        "other_normal_impulse_ns": 0.11975459325202553
+      },
+      "0.15-0.20": {
+        "wheel_longitudinal_impulse_ns": -1.725403343560416,
+        "other_longitudinal_impulse_ns": 0.8339220865445147,
+        "shin_longitudinal_impulse_ns": 0.8339220865445147,
+        "wheel_normal_impulse_ns": 5.341368830364808,
+        "other_normal_impulse_ns": 0.8339220865445147
+      },
+      "0.20-0.30": {
+        "wheel_longitudinal_impulse_ns": -3.4105693535095223,
+        "other_longitudinal_impulse_ns": 1.223710205836558,
+        "shin_longitudinal_impulse_ns": 1.223710205836558,
+        "wheel_normal_impulse_ns": 10.69802589438965,
+        "other_normal_impulse_ns": 1.223710205836558
+      },
+      "0.30-0.40": {
+        "wheel_longitudinal_impulse_ns": -3.436041574922384,
+        "other_longitudinal_impulse_ns": 1.3553118029296067,
+        "shin_longitudinal_impulse_ns": 1.3553118029296067,
+        "wheel_normal_impulse_ns": 10.48254963652065,
+        "other_normal_impulse_ns": 1.3553118029296067
+      },
+      "0.40-0.50": {
+        "wheel_longitudinal_impulse_ns": -3.4048437421328694,
+        "other_longitudinal_impulse_ns": 1.2026657527058662,
+        "shin_longitudinal_impulse_ns": 1.2026657527058662,
+        "wheel_normal_impulse_ns": 10.560461150975158,
+        "other_normal_impulse_ns": 1.2026657527058662
+      }
+    }
+  }
+}

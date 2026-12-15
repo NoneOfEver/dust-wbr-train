@@ -1,0 +1,58 @@
+{
+  "mujoco_transitions": [
+    {
+      "time_s": 0.001,
+      "state": 0
+    },
+    {
+      "time_s": 0.031,
+      "state": 2
+    },
+    {
+      "time_s": 0.331,
+      "state": 4
+    },
+    {
+      "time_s": 1.288,
+      "state": 5
+    }
+  ],
+  "isaac_transitions": [
+    {
+      "time_s": 0.001,
+      "state": 0
+    },
+    {
+      "time_s": 0.031,
+      "state": 2
+    },
+    {
+      "time_s": 0.331,
+      "state": 4
+    },
+    {
+      "time_s": 1.26,
+      "state": 5
+    }
+  ],
+  "both_in_balance_during_command": true,
+  "matched_open_loop_final_gap_m": 0.8705209514891931,
+  "closed_loop_final_gap_m": 0.1107452184261951,
+  "forward_window": {
+    "mujoco_displacement_xyz_m": [
+      0.17160626298393883,
+      0.0005392104471533075,
+      -8.784617341042744e-05
+    ],
+    "isaac_displacement_xyz_m": [
+      0.19209668040275574,
+      -0.007835283875465393,
+      3.662705421447754e-05
+    ],
+    "matched_replay_displacement_xyz_m": [
+      -0.24325984716415405,
+      -0.021521590650081635,
+      7.450580596923828e-09
+    ]
+  }
+}

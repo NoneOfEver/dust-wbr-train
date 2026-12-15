@@ -1,0 +1,10 @@
+{
+  "envs": 256,
+  "gpu": true,
+  "resets": 5120,
+  "invalid_resets": 0,
+  "physics_steps_per_env": 160,
+  "env_steps_per_s": 7272.068360095416,
+  "peak_rss_mib": 6859.90234375,
+  "max_reset_error_m": 0.0
+}

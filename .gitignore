@@ -1,0 +1,28 @@
+# Training output
+logs/
+*.log
+events.out.tfevents.*
+
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Native build outputs
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Local simulation traces
+/resources/isaac/dust_sim/manual_*.jsonl
