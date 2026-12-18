@@ -29,6 +29,7 @@ class InfantryFlatCfg(DirectRLEnvCfg):
     leg_offset_rad: float = 0.10
     wheel_effort_nm: float = 4.0
     max_speed_m_s: float = 0.35
+    max_yaw_rate_rad_s: float = 2.0
     spatial_isolation: bool = False
     observe_forward_speed: bool = False
     wheelbipe_rewards: bool = False
@@ -58,6 +59,8 @@ class WheelbipeFlatEvents:
 @configclass
 class InfantryWheelbipeFlatCfg(InfantryFlatCfg):
     wheelbipe_rewards: bool = True
+    max_speed_m_s: float = 2.0
+    max_yaw_rate_rad_s: float = 2.0
     leg_theta_weight: float = 0.0
     leg_theta_scale_rad: float = math.radians(15.0)
     events = WheelbipeFlatEvents()
@@ -81,7 +84,7 @@ class InfantryFlatEnv(DirectRLEnv):
                 cfg.sim.physx.gpu_max_rigid_patch_count, capacity // 2,
             )
         if cfg.spatial_isolation:
-            cfg.scene.env_spacing = max(cfg.scene.env_spacing, 8.0 if cfg.motion_commands else 6.0)
+            cfg.scene.env_spacing = max(cfg.scene.env_spacing, 24.0 if cfg.motion_commands else 6.0)
         super().__init__(cfg, render_mode, **kwargs)
         self.legs, _ = self.robot.find_joints(LEG_JOINTS, preserve_order=True)
         self.wheels, _ = self.robot.find_joints(WHEEL_JOINTS, preserve_order=True)
@@ -269,7 +272,10 @@ class InfantryFlatEnv(DirectRLEnv):
         action_acc = action_rate - (self.previous_actions - self.older_actions)
         wheel_power = (data.applied_torque[:, self.wheels] * data.joint_vel[:, self.wheels]).abs().sum(dim=-1)
         reward = (
-            torch.exp(-speed_error / 0.09) - speed_error + orientation
+            2.5 * torch.exp(-speed_error / 0.25)
+            + 1.5 * torch.exp(-speed_error / 0.04)
+            - 0.5 * speed_error.clamp(max=4.0)
+            + orientation
             - speed.square() * (command.abs() < 0.1)
             + torch.exp(-height_error.square() / 0.01) - height_error.square()
             - (5.0 * stagger).square()
@@ -288,7 +294,7 @@ class InfantryFlatEnv(DirectRLEnv):
         if self.cfg.motion_commands:
             yaw_error = data.root_ang_vel_b[:, 2] - self.yaw_rate_command[:, 0]
             length_error = axis.norm(dim=-1) - self.leg_length_command
-            reward += torch.exp(-yaw_error.clamp(-0.8, 0.8).square() / 0.25) - 0.25 * yaw_error.square()
+            reward += 1.5 * torch.exp(-yaw_error.square() / 0.25) - 0.25 * yaw_error.square().clamp(max=4.0)
             reward += 0.5 * torch.exp(-(length_error / 0.03).square()).mean(dim=-1)
         if self.cfg.leg_theta_weight > 0.0:
             theta = torch.atan2(axis[..., :2].norm(dim=-1), axis[..., 2])
@@ -301,6 +307,9 @@ class InfantryFlatEnv(DirectRLEnv):
                 "flat/speed_mae_m_s": speed_error.sqrt().mean(),
                 "flat/wheel_stagger_abs_m": stagger.abs().mean(),
             }
+            if self.cfg.motion_commands:
+                self.extras["log"]["flat/yaw_mae_rad_s"] = yaw_error.abs().mean()
+                self.extras["log"]["flat/leg_length_mae_m"] = length_error.abs().mean()
             if self.cfg.leg_theta_weight > 0.0:
                 theta_deg = torch.rad2deg(theta).mean(dim=0)
                 self.extras["log"]["flat/left_axle_to_hip_theta_deg"] = theta_deg[0]
@@ -313,7 +322,7 @@ class InfantryFlatEnv(DirectRLEnv):
         data = self.robot.data
         fallen = (data.projected_gravity_b[:, 2] > -0.5) | (data.root_pos_w[:, 2] < 0.10)
         local_xy = data.root_pos_w[:, :2] - self.scene.env_origins[:, :2]
-        cell_limit = 3.75 if self.cfg.motion_commands and self.cfg.spatial_isolation else 1.5
+        cell_limit = 11.5 if self.cfg.motion_commands and self.cfg.spatial_isolation else 1.5
         left_cell = local_xy.abs().amax(dim=-1) > cell_limit
         timeout = self.episode_length_buf >= self.max_episode_length - 1
         self.extras["termination_causes"] = {"fallen": fallen, "left_cell": left_cell, "timeout": timeout}
@@ -340,8 +349,14 @@ class InfantryFlatEnv(DirectRLEnv):
         )
         self.actions[env_ids] = 0.0
         if self.cfg.motion_commands:
-            self.yaw_rate_command[env_ids] = 0.0
+            yaw = torch.empty_like(self.yaw_rate_command[env_ids]).uniform_(
+                -self.cfg.max_yaw_rate_rad_s, self.cfg.max_yaw_rate_rad_s,
+            )
+            yaw[torch.rand_like(yaw) < 0.2] = 0.0
+            self.yaw_rate_command[env_ids] = yaw
             self.leg_length_command[env_ids] = self.nominal_leg_length
-        self.command[env_ids] = torch.empty_like(self.command[env_ids]).uniform_(
+        speed = torch.empty_like(self.command[env_ids]).uniform_(
             -self.cfg.max_speed_m_s, self.cfg.max_speed_m_s,
         )
+        speed[torch.rand_like(speed) < 0.1] = 0.0
+        self.command[env_ids] = speed
