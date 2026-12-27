@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mjlab-infantry"
+version = "0.1.0"
+description = "Dust Infantry v0.1 closed-chain wheel-legged robot tasks for mjlab (MuJoCo Warp)."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.entry-points."mjlab.tasks"]
+dust_infantry = "mjlab_infantry"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mjlab_infantry*"]
