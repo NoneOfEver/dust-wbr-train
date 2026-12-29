@@ -48,16 +48,18 @@ def get_spec() -> mujoco.MjSpec:
 
 
 WHEEL_GEOM_REGEX = r"^(left|right)_wheel_tire_collision$"
-BODY_COLLISION_REGEX = r"^(base_(lower|upper)|.*_(thigh|shin))_collision$|^(left|right)_bumper[12]_g001_collision$"
+ROLLER_GEOM_REGEX = r"^(left|right)_bumper[12]_g001_collision$"
+BODY_COLLISION_REGEX = r"^(base_(lower|upper)|.*_(thigh|shin))_collision$"
 
 INFANTRY_COLLISION = CollisionCfg(
-    geom_names_expr=(WHEEL_GEOM_REGEX, BODY_COLLISION_REGEX),
+    geom_names_expr=(WHEEL_GEOM_REGEX, ROLLER_GEOM_REGEX, BODY_COLLISION_REGEX),
     contype=0,
     conaffinity=1,
     condim=3,
-    priority={WHEEL_GEOM_REGEX: 1, ".*": 0},
+    priority={WHEEL_GEOM_REGEX: 1, ROLLER_GEOM_REGEX: 1, ".*": 0},
     friction={
         WHEEL_GEOM_REGEX: (1.0, 5e-3, 5e-4),
+        ROLLER_GEOM_REGEX: (0.2, 5e-3, 5e-4),
         ".*": (0.4, 5e-3, 5e-4),
     },
     solref=(0.008, 1.0),

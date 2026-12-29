@@ -85,12 +85,18 @@ class GasSpringActuator(Actuator[GasSpringActuatorCfg]):
         assert self._force is not None
         lo, hi = float(self.cfg.random_range_n[0]), float(self.cfg.random_range_n[1])
         if hi > lo and len(env_ids) > 0:
-            # Shared symmetric or slight per-side offset within random_range_n
-            delta = torch.empty(
-                (len(env_ids), self._force.shape[1]),
-                dtype=torch.float32,
-                device=self._force.device,
+            # Shared symmetric offset across left/right + small per-side manufacturing tolerance
+            # (prevents unrealistic 60 N left-right imbalance on 20 cm stairs while keeping full ±30 N DR)
+            n_envs = len(env_ids)
+            n_targets = self._force.shape[1]
+            common = torch.empty(
+                (n_envs, 1), dtype=torch.float32, device=self._force.device
             ).uniform_(lo, hi)
+            diff_lim = min(7.5, 0.25 * 0.5 * (hi - lo))
+            diff = torch.empty(
+                (n_envs, n_targets), dtype=torch.float32, device=self._force.device
+            ).uniform_(-diff_lim, diff_lim)
+            delta = torch.clamp(common + diff, min=lo, max=hi)
             self._force[env_ids] = float(self.cfg.nominal_force_n) + delta
         elif len(env_ids) > 0:
             self._force[env_ids] = float(self.cfg.nominal_force_n)

@@ -102,7 +102,7 @@ def _make_stair_terrain_cfg(play: bool = False) -> TerrainGeneratorCfg:
             "flat": terrain_gen.BoxFlatTerrainCfg(proportion=0.125),
             # Primitive-box uneven terrain (zero HFIELD multi-contact overflow -> 2-3x faster Warp!)
             "random_rough": terrain_gen.BoxRandomGridTerrainCfg(
-                proportion=0.250,
+                proportion=0.200,
                 grid_width=0.45,
                 grid_height_range=(0.01, 0.04),
                 platform_width=2.0,
@@ -114,10 +114,10 @@ def _make_stair_terrain_cfg(play: bool = False) -> TerrainGeneratorCfg:
                 platform_width=2.0,
                 border_width=0.25,
             ),
-            # 50% of batch: uniform 8-row 8.0 -> 20.0 cm ladder (256 envs/row at 4096 envs!)
+            # 55% of batch: 16.5 -> 20.5 cm ladder on FIXED cylinder rollers (concentrates all power on 17-20.5 cm!)
             "stairs_climb": terrain_gen.BoxInvertedPyramidStairsTerrainCfg(
-                proportion=0.500,
-                step_height_range=(0.08, 0.20),
+                proportion=0.550,
+                step_height_range=(0.165, 0.205),
                 step_width=1.2,
                 platform_width=2.0,
                 border_width=0.25,
@@ -139,8 +139,8 @@ def _make_base_infantry_env_cfg(
         frame=ObjRef(type="site", name="scan_origin", entity="robot"),
         ray_alignment="yaw",
         pattern=GridPatternCfg(
-            size=(0.8, 0.4),
-            resolution=0.2,
+            size=(1.0, 0.5),
+            resolution=0.25,
         ),
         max_distance=2.0,
         exclude_parent_body=True,
@@ -198,6 +198,14 @@ def _make_base_infantry_env_cfg(
             delay_min_lag=0,
             delay_max_lag=obs_delay_max,
         ),
+        "base_lin_acc": ObservationTermCfg(
+            func=mdp.builtin_sensor,
+            params={"sensor_name": "robot/imu_lin_acc"},
+            noise=Unoise(n_min=-0.3, n_max=0.3),
+            scale=0.1,
+            delay_min_lag=0,
+            delay_max_lag=obs_delay_max,
+        ),
         "projected_gravity": ObservationTermCfg(
             func=mdp.projected_gravity,
             noise=Unoise(n_min=-0.05, n_max=0.05),
@@ -215,6 +223,14 @@ def _make_base_infantry_env_cfg(
             func=mdp.actuated_joint_vel,
             params={"asset_cfg": all_act_cfg},
             noise=Unoise(n_min=-1.5, n_max=1.5),
+            scale=0.05,
+            delay_min_lag=0,
+            delay_max_lag=obs_delay_max,
+        ),
+        "actuated_joint_torque": ObservationTermCfg(
+            func=mdp.actuated_joint_torque,
+            params={"asset_cfg": all_act_cfg},
+            noise=Unoise(n_min=-0.5, n_max=0.5),
             scale=0.05,
             delay_min_lag=0,
             delay_max_lag=obs_delay_max,
@@ -266,7 +282,7 @@ def _make_base_infantry_env_cfg(
             terms=actor_terms,
             concatenate_terms=True,
             enable_corruption=not play,
-            history_length=5,
+            history_length=3,
             flatten_history_dim=True,
             nan_policy="sanitize",
         ),
@@ -280,13 +296,13 @@ def _make_base_infantry_env_cfg(
         ),
     }
 
-    # --- Actions: 4 leg position PD targets (clamped) + 2 wheel torque commands ---
-    leg_lim = 1.25 if stair_mode else 0.70
+    # --- Actions: 4 leg position PD targets (lim=1.80 punches past 300N spring barrier to full 95-96 deg!) + 2 wheels ---
+    leg_lim = 1.80 if stair_mode else 0.75
     actions: dict[str, ActionTermCfg] = {
         "leg_pos": JointPositionActionCfg(
             entity_name="robot",
             actuator_names=DUST_LEG_ACT_JOINTS,
-            scale=0.15,
+            scale=0.30,
             use_default_offset=True,
             preserve_order=True,
             clip={".*": (-leg_lim, leg_lim)},
@@ -307,9 +323,11 @@ def _make_base_infantry_env_cfg(
             resampling_time_range=(1000.0, 1000.0) if play else (5.0, 10.0),
             rel_standing_envs=0.0 if play else 0.15,
             bimodal_stair_height=stair_mode and (not play),
-            high_height_prob=0.70,
+            high_height_prob=0.72,
             low_height_range=(0.165, 0.175),
-            high_height_range=(0.240, 0.258),
+            high_height_range=(0.250, 0.258),
+            stair_min_abs_vx=1.2,
+            stair_max_abs_vx=1.8,
             lin_vel_x_range=(-1.8, 1.8),
             ang_vel_z_range=(-2.0, 2.0),
             height_range=(0.15, 0.258),
@@ -318,19 +336,26 @@ def _make_base_infantry_env_cfg(
     }
 
     # --- Events & Domain Randomization ---
+    reset_base_params: dict[str, object] = {
+        "pose_range": {
+            "x": (-0.25, 0.25),
+            "y": (-0.25, 0.25),
+            "z": (0.002, 0.015),
+            "yaw": (0.0, 0.0) if play else (-math.pi, math.pi),
+        },
+        "velocity_range": {},
+    }
+    if stair_mode and not play:
+        reset_base_params["cardinal_prob"] = 0.65
+        reset_base_params["cardinal_jitter_rad"] = 0.20
+
     events: dict[str, EventTermCfg] = {
         "reset_base": EventTermCfg(
-            func=mdp.reset_root_state_uniform,
+            func=mdp.reset_root_state_cardinal_biased
+            if (stair_mode and not play)
+            else mdp.reset_root_state_uniform,
             mode="reset",
-            params={
-                "pose_range": {
-                    "x": (-0.25, 0.25),
-                    "y": (-0.25, 0.25),
-                    "z": (0.002, 0.015),
-                    "yaw": (0.0, 0.0) if play else (-math.pi, math.pi),
-                },
-                "velocity_range": {},
-            },
+            params=reset_base_params,
         ),
         "reset_robot_joints": EventTermCfg(
             func=mdp.reset_joints_by_offset,
@@ -398,13 +423,13 @@ def _make_base_infantry_env_cfg(
         ),
         "track_ang_vel_z": RewardTermCfg(
             func=mdp.track_ang_vel_z_exp,
-            weight=3.0 if not stair_mode else 2.0,
-            params={"command_name": "infantry_cmd", "sigma": 0.25, "in_stair_scale": 1.0},
+            weight=3.0 if not stair_mode else 2.5,
+            params={"command_name": "infantry_cmd", "sigma": 0.25, "in_stair_scale": 1.2},
         ),
         "track_ang_vel_z_sq": RewardTermCfg(
             func=mdp.track_ang_vel_z_sq,
             weight=-1.5,
-            params={"command_name": "infantry_cmd", "in_stair_scale": 0.6},
+            params={"command_name": "infantry_cmd", "in_stair_scale": 1.5},
         ),
         "stand_still": RewardTermCfg(
             func=mdp.stand_still_vel_penalty,
@@ -414,48 +439,49 @@ def _make_base_infantry_env_cfg(
         "track_height_exp": RewardTermCfg(
             func=mdp.base_height_track_exp,
             weight=2.5 if not stair_mode else 2.0,
-            params={"command_name": "infantry_cmd", "sigma": 0.008, "in_stair_scale": 1.0},
+            params={"command_name": "infantry_cmd", "sigma": 0.008, "in_stair_scale": 0.0},
         ),
         "track_height_exp_tight": RewardTermCfg(
             func=mdp.base_height_track_tight,
             weight=3.0 if not stair_mode else 1.8,
-            params={"command_name": "infantry_cmd", "sigma": 0.001, "in_stair_scale": 0.15},
+            params={"command_name": "infantry_cmd", "sigma": 0.001, "in_stair_scale": 0.0},
         ),
         "flat_orientation_pitch_l2": RewardTermCfg(
             func=mdp.flat_orientation_pitch_l2,
             weight=-6.0 if not stair_mode else -4.0,
-            params={"in_stair_scale": 1.0},
+            params={"in_stair_scale": 0.08},
         ),
         "flat_orientation_pitch_exp": RewardTermCfg(
             func=mdp.flat_orientation_pitch_exp,
             weight=3.0 if not stair_mode else 1.2,
-            params={"sigma": 0.02, "in_stair_scale": 1.0},
+            params={"sigma": 0.02, "in_stair_scale": 0.08},
         ),
         "flat_orientation_roll": RewardTermCfg(
             func=mdp.flat_orientation_roll,
             weight=-10.0,
-            params={"in_stair_scale": 0.6},
+            params={"in_stair_scale": 1.2},
         ),
-        # CRITICAL: Two-wheel sync boosted 1.5x during stair climb -> zero single-wheel twist!
+        # Balanced two-wheel sync: keeps head-on climbs synchronized while allowing natural slight
+        # leg stagger (5cm deadzone) when squaring up on oblique approaches!
         "no_fork_x": RewardTermCfg(
             func=mdp.no_fork_x,
-            weight=-1.5,
+            weight=-2.0,
             params={"threshold": 0.05, "in_stair_scale": 1.5},
         ),
         "no_fork_z": RewardTermCfg(
             func=mdp.no_fork_z,
-            weight=-2.5,
-            params={"threshold": 0.05, "in_stair_scale": 1.5},
+            weight=-4.5 if stair_mode else -3.0,
+            params={"threshold": 0.04 if stair_mode else 0.05, "in_stair_scale": 1.8},
         ),
         "undesired_contact": RewardTermCfg(
             func=mdp.undesired_body_contact,
             weight=-5.0 if not stair_mode else -2.5,
-            params={"sensor_name": "body_ground_contact", "in_stair_scale": 0.05},
+            params={"sensor_name": "body_ground_contact", "in_stair_scale": 0.0},
         ),
         "action_rate": RewardTermCfg(
             func=mdp.action_rate_stair_aware,
-            weight=-0.02,
-            params={"in_stair_scale": 0.05},
+            weight=-0.04 if not stair_mode else -0.02,
+            params={"in_stair_scale": 0.02},
         ),
         "leg_joint_vel": RewardTermCfg(
             func=mdp.leg_joint_vel_l2,
@@ -475,20 +501,35 @@ def _make_base_infantry_env_cfg(
     }
 
     if stair_mode and not play:
+        rewards["stair_slide_progress"] = RewardTermCfg(
+            func=mdp.stair_slide_progress,
+            weight=8.0,
+            params={"command_name": "infantry_cmd", "max_vel": 1.6},
+        )
+        rewards["stair_leg_backswing"] = RewardTermCfg(
+            func=mdp.stair_leg_backswing,
+            weight=14.0,
+            params={"asset_cfg": leg_cfg, "command_name": "infantry_cmd", "target_rad": 1.34},
+        )
+        rewards["stair_heading_align"] = RewardTermCfg(
+            func=mdp.stair_heading_align,
+            weight=2.5,
+            params={"sigma": 0.08},
+        )
         rewards["stair_wheel_above_ref"] = RewardTermCfg(
             func=mdp.stair_wheel_above_ref, weight=3.5
         )
         rewards["stair_height_progress"] = RewardTermCfg(
-            func=mdp.stair_height_progress, weight=8.0
+            func=mdp.stair_height_progress, weight=10.0
         )
         rewards["stair_success_event"] = RewardTermCfg(
-            func=mdp.stair_success_event, weight=600.0
+            func=mdp.stair_success_event, weight=1800.0
         )
         rewards["stair_fast_success"] = RewardTermCfg(
-            func=mdp.stair_fast_success_event, weight=400.0
+            func=mdp.stair_fast_success_event, weight=1000.0
         )
         rewards["stair_failure_event"] = RewardTermCfg(
-            func=mdp.stair_failure_event, weight=-50.0
+            func=mdp.stair_failure_event, weight=-350.0
         )
 
     # --- Terminations ---

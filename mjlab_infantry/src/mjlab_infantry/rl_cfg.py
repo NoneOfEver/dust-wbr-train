@@ -13,19 +13,24 @@ def infantry_ppo_runner_cfg(
     experiment_name: str = "dust_infantry_flat",
     max_iterations: int = 1500,
 ) -> RslRlOnPolicyRunnerCfg:
-    """Standard RSL-RL PPO config matching our 512-256-128 ELU architecture."""
+    """Recurrent GRU actor (implicit stair-climb phase recognizer) + privileged MLP critic."""
     return RslRlOnPolicyRunnerCfg(
         actor=RslRlModelCfg(
-            hidden_dims=(512, 256, 128),
+            class_name="RNNModel",
+            rnn_type="gru",
+            rnn_hidden_dim=256,
+            rnn_num_layers=1,
+            hidden_dims=(256, 128),
             activation="elu",
             obs_normalization=True,
             distribution_cfg={
                 "class_name": "GaussianDistribution",
-                "init_std": 0.65,
+                "init_std": 0.45,
                 "std_type": "scalar",
             },
         ),
         critic=RslRlModelCfg(
+            class_name="MLPModel",
             hidden_dims=(512, 256, 128),
             activation="elu",
             obs_normalization=True,
@@ -34,7 +39,7 @@ def infantry_ppo_runner_cfg(
             value_loss_coef=1.0,
             use_clipped_value_loss=True,
             clip_param=0.2,
-            entropy_coef=0.005,
+            entropy_coef=0.0015,
             num_learning_epochs=5,
             num_mini_batches=4,
             learning_rate=1.0e-3,

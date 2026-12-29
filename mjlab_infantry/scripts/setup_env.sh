@@ -47,20 +47,11 @@ if [ ! -x "$VENV_DIR/bin/python" ]; then
 fi
 
 if ! "$VENV_DIR/bin/python" -c "import torch, mjlab, mujoco, mujoco_warp, glfw, imageio, PIL" 2>/dev/null; then
-  if [ ! -d "$MJLAB_REPO/.git" ]; then
-    git clone --depth 1 https://github.com/mujocolab/mjlab.git "$MJLAB_REPO" || rm -rf "$MJLAB_REPO"
-  fi
-
-  if [ -d "$MJLAB_REPO/.git" ]; then
-    (cd "$MJLAB_REPO" && uv sync --python "$VENV_DIR/bin/python" --extra cu126) || true
-  fi
-
-  # Ensure all runtime dependencies for SuperMimic WM + MuJoCo live viewer are installed
-  uv pip install --python "$VENV_DIR/bin/python" \
-    --extra-index-url https://mirrors.aliyun.com/pypi/simple \
-    --extra-index-url https://pypi.nvidia.com/ \
-    --index-strategy unsafe-best-match \
-    "torch>=2.6.0" "mjlab" "glfw" "imageio[ffmpeg]" "pillow"
+  # Install directly from Aliyun PyPI mirror (bypasses slow download.pytorch.org & pypi.nvidia.com)
+  env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy \
+    uv pip install --python "$VENV_DIR/bin/python" \
+    --index-url https://mirrors.aliyun.com/pypi/simple \
+    "torch" "mjlab" "glfw" "imageio[ffmpeg]" "pillow"
 fi
 
 # 4. Install local mjlab_infantry package in editable mode

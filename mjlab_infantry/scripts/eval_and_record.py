@@ -82,6 +82,8 @@ def run_flat_eval(ckpt: str) -> None:
         ("FLAT_FWD_HIGH",   1.2, 0.0, 0.255),
     ]
     obs, _ = wenv.reset()
+    if hasattr(policy, "reset"):
+        policy.reset()
     cmd_term._gui_override = True
     sm = get_stair_sm(env)
     vxs, wzs, hs, ps, rs = [], [], [], [], []
@@ -93,6 +95,8 @@ def run_flat_eval(ckpt: str) -> None:
                 cmd_term._cmd[i, 2] = wz
                 cmd_term._cmd[i, 3] = h
             obs, _, done, _ = wenv.step(policy(obs))
+            if hasattr(policy, "reset") and torch.any(done.bool()):
+                policy.reset(done.bool())
             fell |= done.bool() & (env.episode_length_buf < env.max_episode_length)
             if step >= 100:
                 r = env.scene["robot"].data
@@ -154,6 +158,8 @@ def run_stair_eval(ckpt: str) -> list[tuple[float, float]]:
     ]:
         # Place env i cleanly at exact center of column i, facing +X
         obs, _ = wenv.reset()
+        if hasattr(policy, "reset"):
+            policy.reset()
         origins = terrain.terrain_origins[0, :n].clone()  # [n, 3]
         root_state = robot.data.default_root_state.clone()
         root_state[:, :3] = origins + torch.tensor([0.0, 0.0, 0.255], device="cuda:0")
@@ -186,6 +192,8 @@ def run_stair_eval(ckpt: str) -> list[tuple[float, float]]:
                 cmd_term._cmd[:, 2] = 0.0
                 cmd_term._cmd[:, 3] = cmd_h
                 obs, _, done, _ = wenv.step(policy(obs))
+                if hasattr(policy, "reset") and torch.any(done.bool()):
+                    policy.reset(done.bool())
                 sm.update()
                 fell |= done.bool() & (env.episode_length_buf < env.max_episode_length)
                 w_pos = robot.data.site_pose_w[:, sm._wheel_site_ids, :3]
@@ -276,6 +284,8 @@ def record_demo_video(ckpt: str, step_heights_cm: list[float], output_mp4: str, 
         policy = _load_policy(wenv, ckpt)
 
         obs, _ = wenv.reset()
+        if hasattr(policy, "reset"):
+            policy.reset()
         robot = env.scene["robot"]
         origin = env.scene.terrain.terrain_origins[0, 0].clone()
         root_state = robot.data.default_root_state.clone()
@@ -299,6 +309,8 @@ def record_demo_video(ckpt: str, step_heights_cm: list[float], output_mp4: str, 
                 cmd_term._cmd[0, 2] = 0.0
                 cmd_term._cmd[0, 3] = 0.255
                 obs, _, done, _ = wenv.step(policy(obs))
+                if hasattr(policy, "reset") and torch.any(done.bool()):
+                    policy.reset(done.bool())
                 sm.update()
                 if step % 2 == 0:  # 25 FPS video (50 Hz policy / 2)
                     rgb = env.render()

@@ -238,6 +238,14 @@ def build() -> None:
                 g.attrib["contype"] = "1"
                 g.attrib["conaffinity"] = "1"
                 g.attrib["group"] = "3"
+                # Fix original CAD export bug: shin rollers (bumper1/bumper2) have free _spin hinges
+                # and exact circular STL meshes, but were exported as oversized sharp-cornered boxes!
+                if bname in ("left_bumper1", "right_bumper1"):
+                    g.attrib["type"] = "cylinder"
+                    g.attrib["size"] = "0.0125 0.0075"  # exact Ø25.00mm x 15.00mm roller
+                elif bname in ("left_bumper2", "right_bumper2"):
+                    g.attrib["type"] = "cylinder"
+                    g.attrib["size"] = "0.0200 0.0050"  # exact Ø40.00mm x 10.00mm roller
                 continue
             # Remove all other fragment collision boxes/meshes
             b.remove(g)

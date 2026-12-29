@@ -43,6 +43,15 @@ def actuated_joint_vel(
     return asset.data.joint_vel[:, asset_cfg.joint_ids]
 
 
+def actuated_joint_torque(
+    env: ManagerBasedRlEnv,
+    asset_cfg: SceneEntityCfg = SceneEntityCfg("robot"),
+) -> torch.Tensor:
+    """Motor actuator torques of the 4 leg drives + 2 wheels (real CAN current feedback!)."""
+    asset: Entity = env.scene[asset_cfg.name]
+    return asset.data.qfrc_actuator[:, asset_cfg.joint_ids]
+
+
 def relative_base_height(env: ManagerBasedRlEnv) -> torch.Tensor:
     """Privileged roll-invariant height of base centerline above local ground [B, 1]."""
     sm = get_stair_sm(env)
